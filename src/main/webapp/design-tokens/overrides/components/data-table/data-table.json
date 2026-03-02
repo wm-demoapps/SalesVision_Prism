@@ -1,0 +1,265 @@
+{
+  "data-table" : {
+    "appearances" : {
+      "default" : {
+        "mapping" : {
+          "header" : {
+            "row" : {
+              "background" : {
+                "value" : "{color.surface.bright.@.value}"
+              },
+              "color" : {
+                "value" : "{color.black.@.value}"
+              },
+              "font-family" : {
+                "value" : "{label.large.font-family.value}"
+              },
+              "font-size" : {
+                "value" : "{label.small.font-size.value}"
+              },
+              "font-weight" : {
+                "value" : "{label.large.font-weight.value}"
+              },
+              "letterspacing" : {
+                "value" : "{label.large.letter-spacing.value}"
+              }
+            }
+          },
+          "body" : {
+            "row" : {
+              "font-size" : {
+                "value" : "{body.medium.font-size.value}"
+              },
+              "font-family" : {
+                "value" : "{body.medium.font-family.value}"
+              },
+              "font-weight" : {
+                "value" : "{body.medium.font-weight.value}"
+              },
+              "letter-spacing" : {
+                "value" : "{label.large.letter-spacing.value}"
+              },
+              "line-height" : {
+                "value" : "{label.large.line-height.value}"
+              },
+              "background-even" : {
+                "value" : "{color.surface.variant.@.value}"
+              },
+              "background-odd" : {
+                "value" : "{color.surface.variant.@.value}"
+              }
+            },
+            "cell" : {
+              "border" : {
+                "style" : {
+                  "value" : "{border.style.none.value}"
+                }
+              }
+            }
+          }
+        }
+      },
+      "TableSalesPipeline" : {
+        "mapping" : {
+          "border" : {
+            "collapse" : {
+              "value" : "unset"
+            },
+            "spacing" : {
+              "value" : "unset"
+            }
+          },
+          "overlay" : {
+            "background" : {
+              "value" : "{color.white.@.value}"
+            },
+            "color" : {
+              "value" : "{color.white.@.value}"
+            },
+            "opacity" : {
+              "value" : "90%"
+            }
+          },
+          "padding" : {
+            "value" : "{space.3.value}"
+          },
+          "header" : {
+            "row" : {
+              "color" : {
+                "value" : "{color.on-background.@.value}"
+              },
+              "background" : {
+                "value" : "{color.surface.bright.@.value}"
+              },
+              "font-size" : {
+                "value" : "{label.medium.font-size.value}"
+              },
+              "font-weight" : {
+                "value" : "{label.medium.font-weight.value}"
+              },
+              "font-family" : {
+                "value" : "{label.medium.font-family.value}"
+              },
+              "line-height" : {
+                "value" : "{label.medium.line-height.value}"
+              },
+              "letterspacing" : {
+                "value" : "{label.medium.letter-spacing.value}"
+              }
+            },
+            "cell" : {
+              "padding" : {
+                "value" : "{space.3.value}"
+              },
+              "border" : {
+                "width" : {
+                  "value" : "{border.width.0.value} {border.width.0.value} {border.width.base.value} {border.width.0.value}"
+                },
+                "style" : {
+                  "value" : "{border.style.base.value}"
+                },
+                "color" : {
+                  "value" : "{color.border.@.value}"
+                }
+              },
+              "text-overflow" : {
+                "value" : "ellipsis"
+              },
+              "overflow" : {
+                "value" : "hidden"
+              },
+              "position" : {
+                "value" : "relative"
+              },
+              "display" : {
+                "value" : "ruby"
+              },
+              "white-space" : {
+                "value" : "normal"
+              },
+              "word-break" : {
+                "value" : "auto-phrase"
+              }
+            }
+          },
+          "body" : {
+            "row" : {
+              "background-odd" : {
+                "value" : "#F9FAFF"
+              },
+              "background-even" : {
+                "value" : "{color.white.@.value}"
+              },
+              "color" : {
+                "value" : "{color.on-background.@.value}"
+              },
+              "font-size" : {
+                "value" : "{label.medium.font-size.value}"
+              },
+              "font-weight" : {
+                "value" : "{label.medium.font-weight.value}"
+              },
+              "font-family" : {
+                "value" : "{label.medium.font-family.value}"
+              },
+              "line-height" : {
+                "value" : "{label.medium.line-height.value}"
+              },
+              "letter-spacing" : {
+                "value" : "{label.medium.letter-spacing.value}"
+              }
+            },
+            "cell" : {
+              "padding" : {
+                "value" : "{space.3.value}"
+              },
+              "border" : {
+                "width" : {
+                  "value" : "{border.width.0.value} {border.width.0.value} {border.width.base.value} {border.width.0.value}"
+                },
+                "style" : {
+                  "value" : "{border.style.base.value}"
+                },
+                "color" : {
+                  "value" : "{color.border.@.value}"
+                },
+                "radius" : {
+                  "value" : "{radius.md.value}"
+                }
+              },
+              "text-overflow" : {
+                "value" : "ellipsis"
+              },
+              "overflow" : {
+                "value" : "hidden"
+              },
+              "vertical-align" : {
+                "value" : "middle"
+              }
+            },
+            "action" : {
+              "display" : {
+                "value" : "inline-flex"
+              },
+              "padding" : {
+                "value" : "{space.2.value}"
+              },
+              "margin" : {
+                "value" : "{space.0.value}"
+              },
+              "icon-size" : {
+                "value" : "{h5.font-size.value}"
+              }
+            }
+          },
+          "sort" : {
+            "icon" : {
+              "size" : {
+                "value" : "{icon.size.sm.value}"
+              },
+              "color" : {
+                "value" : "{color.on-background.@.value}"
+              }
+            }
+          },
+          "layout" : {
+            "value" : "fixed"
+          },
+          "states" : {
+            "hover" : {
+              "body" : {
+                "row" : {
+                  "background-even" : {
+                    "value" : "{color.surface.variant.@.value}"
+                  },
+                  "background-odd" : {
+                    "value" : "{color.surface.variant.@.value}"
+                  }
+                }
+              }
+            },
+            "active" : {
+              "body" : {
+                "row" : {
+                  "background-even" : {
+                    "value" : "{color.surface.container.lowest.@.value}"
+                  },
+                  "background-odd" : {
+                    "value" : "{color.surface.container.lowest.@.value}"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "TableSalesPipeline" : {
+          "source" : "user"
+        }
+      }
+    }
+  }
+}

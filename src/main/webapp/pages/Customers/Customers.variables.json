@@ -1,0 +1,1326 @@
+{
+  "allPolicyData" : {
+    "_id" : "wm-allPolicyData-wm.Variable-1764832007941",
+    "name" : "allPolicyData",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "Customer Name" : "Davis",
+      "Products Name" : "Health Secure",
+      "Sales" : "$9,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Thomas",
+      "Products Name" : "Health Secure",
+      "Sales" : "$8,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Peterson",
+      "Products Name" : "Health Secure",
+      "Sales" : "$1,300",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Gibson",
+      "Products Name" : "Health Secure",
+      "Sales" : "$9,900",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Rose",
+      "Products Name" : "Health Secure",
+      "Sales" : "$4,800",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Gardner",
+      "Products Name" : "Health Secure",
+      "Sales" : "$3,700",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Elliott",
+      "Products Name" : "Health Secure",
+      "Sales" : "$5,600",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Reid",
+      "Products Name" : "Health Secure",
+      "Sales" : "$9,600",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Larson",
+      "Products Name" : "Health Secure",
+      "Sales" : "$3,200",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Soto",
+      "Products Name" : "Health Secure",
+      "Sales" : "$8,100",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Walters",
+      "Products Name" : "Health Secure",
+      "Sales" : "$9,500",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Caldwell",
+      "Products Name" : "Health Secure",
+      "Sales" : "$1,100",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Bush",
+      "Products Name" : "Health Secure",
+      "Sales" : "$6,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Parks",
+      "Products Name" : "Health Secure",
+      "Sales" : "$2,700",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Farmer",
+      "Products Name" : "Health Secure",
+      "Sales" : "$2,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Blair",
+      "Products Name" : "Health Secure",
+      "Sales" : "$8,800",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Stricklan",
+      "Products Name" : "Health Secure",
+      "Sales" : "$5,800",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Adkins",
+      "Products Name" : "Health Secure",
+      "Sales" : "$8,500",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Fitzgeral",
+      "Products Name" : "Health Secure",
+      "Sales" : "$2,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Jacob Goldthrite",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$10,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Cooke",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$9,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Velazquez",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$1,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Turner",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$3,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Cook",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$7,100",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Cooper",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$10,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Henderson",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$1,400",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Reynolds",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$3,700",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Henry",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$3,400",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Morales",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$3,100",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Dean",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$7,600",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Hanson",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$3,200",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Holland",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$6,400",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Castro",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$5,800",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Lambert",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$4,200",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Keller",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$4,200",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Bowen",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$2,600",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Potter",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$5,900",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Buckner",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$2,200",
+      "Renewal Period" : 10
+    }, {
+      "Customer Name" : "David Oakes",
+      "Products Name" : "Car Insurance",
+      "Sales" : "$8,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "David Savage",
+      "Products Name" : "Car Insurance",
+      "Sales" : "$9,600",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Huber",
+      "Products Name" : "Car Insurance",
+      "Sales" : "$8,300",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Moore",
+      "Products Name" : "Car Insurance",
+      "Sales" : "$7,400",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Jackson",
+      "Products Name" : "Car Insurance",
+      "Sales" : "$4,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Baker",
+      "Products Name" : "Car Insurance",
+      "Sales" : "$3,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Edwards",
+      "Products Name" : "Car Insurance",
+      "Sales" : "$7,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Morris",
+      "Products Name" : "Car Insurance",
+      "Sales" : "$2,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Sanchez",
+      "Products Name" : "Fidelity Bonds",
+      "Sales" : "$7,700",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Mills",
+      "Products Name" : "Fidelity Bonds",
+      "Sales" : "$7,700",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Gilbert",
+      "Products Name" : "Fidelity Bonds",
+      "Sales" : "$3,300",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Salazar",
+      "Products Name" : "Fidelity Bonds",
+      "Sales" : "$6,300",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Thornton",
+      "Products Name" : "Fidelity Bonds",
+      "Sales" : "$4,100",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Gill",
+      "Products Name" : "Fidelity Bonds",
+      "Sales" : "$5,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Wooten",
+      "Products Name" : "General Insurance",
+      "Sales" : "$9,200",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Lee",
+      "Products Name" : "General Insurance",
+      "Sales" : "$8,400",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Gonzalez",
+      "Products Name" : "General Insurance",
+      "Sales" : "$8,300",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Cox",
+      "Products Name" : "General Insurance",
+      "Sales" : "$2,100",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Wood",
+      "Products Name" : "General Insurance",
+      "Sales" : "$2,400",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Mcdonald",
+      "Products Name" : "General Insurance",
+      "Sales" : "$2,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Hunt",
+      "Products Name" : "General Insurance",
+      "Sales" : "$6,100",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Black",
+      "Products Name" : "General Insurance",
+      "Sales" : "$1,500",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Lawrence",
+      "Products Name" : "General Insurance",
+      "Sales" : "$4,500",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Little",
+      "Products Name" : "General Insurance",
+      "Sales" : "$7,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Kim",
+      "Products Name" : "General Insurance",
+      "Sales" : "$4,500",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Fleming",
+      "Products Name" : "General Insurance",
+      "Sales" : "$7,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Jimenez",
+      "Products Name" : "General Insurance",
+      "Sales" : "$8,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Fletcher",
+      "Products Name" : "General Insurance",
+      "Sales" : "$7,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Watts",
+      "Products Name" : "General Insurance",
+      "Sales" : "$9,900",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Santiago",
+      "Products Name" : "General Insurance",
+      "Sales" : "$8,200",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Whitley",
+      "Products Name" : "Home insurance",
+      "Sales" : "$3,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Vang",
+      "Products Name" : "Home insurance",
+      "Sales" : "$8,500",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Thompson",
+      "Products Name" : "Home insurance",
+      "Sales" : "$4,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Mitchell",
+      "Products Name" : "Home insurance",
+      "Sales" : "$6,300",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Gray",
+      "Products Name" : "Home insurance",
+      "Sales" : "$3,800",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Watson",
+      "Products Name" : "Home insurance",
+      "Sales" : "$7,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Price",
+      "Products Name" : "Home insurance",
+      "Sales" : "$4,400",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Cole",
+      "Products Name" : "Home insurance",
+      "Sales" : "$6,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Jones",
+      "Products Name" : "Life insurance",
+      "Sales" : "$3,900",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Campbell",
+      "Products Name" : "Life insurance",
+      "Sales" : "$3,100",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Evans",
+      "Products Name" : "Life insurance",
+      "Sales" : "$5,300",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Ferguson",
+      "Products Name" : "Life insurance",
+      "Sales" : "$2,500",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Byrd",
+      "Products Name" : "Life insurance",
+      "Sales" : "$3,400",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Gregory",
+      "Products Name" : "Life insurance",
+      "Sales" : "$3,400",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Rhodes",
+      "Products Name" : "Life insurance",
+      "Sales" : "$3,400",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Lyons",
+      "Products Name" : "Life insurance",
+      "Sales" : "$5,200",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Martin",
+      "Products Name" : "Livestock insurance",
+      "Sales" : "$5,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Ward",
+      "Products Name" : "Livestock insurance",
+      "Sales" : "$1,800",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Coleman",
+      "Products Name" : "Livestock insurance",
+      "Sales" : "$7,700",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Reyes",
+      "Products Name" : "Livestock insurance",
+      "Sales" : "$9,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Burns",
+      "Products Name" : "Livestock insurance",
+      "Sales" : "$1,400",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Lowe",
+      "Products Name" : "Livestock insurance",
+      "Sales" : "$8,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Cross",
+      "Products Name" : "Livestock insurance",
+      "Sales" : "$7,700",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Moss",
+      "Products Name" : "Livestock insurance",
+      "Sales" : "$2,600",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Wilson",
+      "Products Name" : "Longevity Bonds",
+      "Sales" : "$5,200",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Ellis",
+      "Products Name" : "Longevity Bonds",
+      "Sales" : "$2,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Cruz",
+      "Products Name" : "Longevity Bonds",
+      "Sales" : "$9,900",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Wells",
+      "Products Name" : "Longevity Bonds",
+      "Sales" : "$5,600",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Shaw",
+      "Products Name" : "Longevity Bonds",
+      "Sales" : "$1,900",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Payne",
+      "Products Name" : "Longevity Bonds",
+      "Sales" : "$4,600",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Stanley",
+      "Products Name" : "Longevity Bonds",
+      "Sales" : "$7,300",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Rodriguez",
+      "Products Name" : "Mortgage insurance",
+      "Sales" : "$1,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Adams",
+      "Products Name" : "Mortgage insurance",
+      "Sales" : "$7,100",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Perez",
+      "Products Name" : "Mortgage insurance",
+      "Sales" : "$3,800",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Ford",
+      "Products Name" : "Mortgage insurance",
+      "Sales" : "$6,100",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Stone",
+      "Products Name" : "Mortgage insurance",
+      "Sales" : "$7,100",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Willis",
+      "Products Name" : "Mortgage insurance",
+      "Sales" : "$4,300",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Ray",
+      "Products Name" : "Mortgage insurance",
+      "Sales" : "$5,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Puckett",
+      "Products Name" : "Travel Insurance",
+      "Sales" : "$5,700",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Garcia",
+      "Products Name" : "Travel Insurance",
+      "Sales" : "$9,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Hall",
+      "Products Name" : "Travel Insurance",
+      "Sales" : "$9,400",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Rivera",
+      "Products Name" : "Travel Insurance",
+      "Sales" : "$5,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Griffin",
+      "Products Name" : "Travel Insurance",
+      "Sales" : "$9,500",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Graham",
+      "Products Name" : "Travel Insurance",
+      "Sales" : "$1,900",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Wallace",
+      "Products Name" : "Travel Insurance",
+      "Sales" : "$9,300",
+      "Renewal Period" : 30
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "CustomerSales" : {
+    "_id" : "wm-CustomerSales-wm.LiveVariable-1581669114408",
+    "name" : "CustomerSales",
+    "owner" : "Page",
+    "category" : "wm.LiveVariable",
+    "dataBinding" : [ ],
+    "operation" : "read",
+    "dataSet" : [ ],
+    "type" : "Sales",
+    "isList" : true,
+    "saveInPhonegap" : false,
+    "maxResults" : 8,
+    "designMaxResults" : 8,
+    "onSuccess" : "CustomerSalesonSuccess(variable, data, options)",
+    "onBeforeDatasetReady" : "CustomerSalesonBeforeDatasetReady(variable, data, options)",
+    "inFlightBehavior" : "executeLast",
+    "startUpdate" : false,
+    "autoUpdate" : true,
+    "transformationRequired" : false,
+    "liveSource" : "SalesVision",
+    "ignoreCase" : true,
+    "matchMode" : "startignorecase",
+    "orderBy" : "id asc",
+    "propertiesMap" : {
+      "columns" : [ {
+        "fieldName" : "products",
+        "type" : "integer",
+        "fullyQualifiedType" : "integer",
+        "columnName" : "PRODUCT_ID",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 0,
+        "precision" : 10,
+        "generator" : "assigned",
+        "isRelated" : true,
+        "relatedTableName" : "PRODUCTS",
+        "relatedEntityName" : "Products",
+        "relatedColumnName" : "productId",
+        "relatedFieldName" : "products.id",
+        "targetTable" : "PRODUCTS",
+        "scale" : 0,
+        "columns" : [ {
+          "fieldName" : "id",
+          "type" : "integer",
+          "fullyQualifiedType" : "integer",
+          "columnName" : "ID",
+          "isPrimaryKey" : true,
+          "notNull" : true,
+          "length" : 0,
+          "precision" : 10,
+          "generator" : "identity",
+          "isRelated" : false,
+          "scale" : 0
+        }, {
+          "fieldName" : "name",
+          "type" : "string",
+          "fullyQualifiedType" : "string",
+          "columnName" : "NAME",
+          "isPrimaryKey" : false,
+          "notNull" : true,
+          "length" : 40,
+          "precision" : 0,
+          "generator" : "assigned",
+          "isRelated" : false,
+          "scale" : 0
+        } ]
+      }, {
+        "fieldName" : "quotes",
+        "type" : "integer",
+        "fullyQualifiedType" : "integer",
+        "columnName" : "QUOTE_ID",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 0,
+        "precision" : 10,
+        "generator" : "assigned",
+        "isRelated" : true,
+        "relatedTableName" : "QUOTES",
+        "relatedEntityName" : "Quotes",
+        "relatedColumnName" : "quoteId",
+        "relatedFieldName" : "quotes.id",
+        "targetTable" : "QUOTES",
+        "scale" : 0,
+        "columns" : [ {
+          "fieldName" : "reps",
+          "type" : "integer",
+          "fullyQualifiedType" : "integer",
+          "columnName" : "REP_ID",
+          "isPrimaryKey" : false,
+          "notNull" : false,
+          "length" : 0,
+          "precision" : 10,
+          "generator" : "assigned",
+          "isRelated" : true,
+          "relatedColumnName" : "repId",
+          "targetTable" : "REPS",
+          "scale" : 0
+        }, {
+          "fieldName" : "customers",
+          "type" : "integer",
+          "fullyQualifiedType" : "integer",
+          "columnName" : "CUSTOMER_ID",
+          "isPrimaryKey" : false,
+          "notNull" : false,
+          "length" : 0,
+          "precision" : 10,
+          "generator" : "assigned",
+          "isRelated" : true,
+          "relatedColumnName" : "customerId",
+          "targetTable" : "CUSTOMERS",
+          "scale" : 0
+        }, {
+          "fieldName" : "products",
+          "type" : "integer",
+          "fullyQualifiedType" : "integer",
+          "columnName" : "PRODUCT_ID",
+          "isPrimaryKey" : false,
+          "notNull" : false,
+          "length" : 0,
+          "precision" : 10,
+          "generator" : "assigned",
+          "isRelated" : true,
+          "relatedColumnName" : "productId",
+          "targetTable" : "PRODUCTS",
+          "scale" : 0
+        }, {
+          "fieldName" : "quoteStatus",
+          "type" : "integer",
+          "fullyQualifiedType" : "integer",
+          "columnName" : "QUOTE_STATUS_REF",
+          "isPrimaryKey" : false,
+          "notNull" : false,
+          "length" : 0,
+          "precision" : 10,
+          "generator" : "assigned",
+          "isRelated" : true,
+          "relatedColumnName" : "quoteStatusRef",
+          "targetTable" : "QUOTE_STATUS",
+          "scale" : 0
+        }, {
+          "fieldName" : "id",
+          "type" : "integer",
+          "fullyQualifiedType" : "integer",
+          "columnName" : "ID",
+          "isPrimaryKey" : true,
+          "notNull" : true,
+          "length" : 0,
+          "precision" : 10,
+          "generator" : "identity",
+          "isRelated" : false,
+          "scale" : 0
+        }, {
+          "fieldName" : "entryDate",
+          "type" : "date",
+          "fullyQualifiedType" : "date",
+          "columnName" : "ENTRY_DATE",
+          "isPrimaryKey" : false,
+          "notNull" : false,
+          "length" : 0,
+          "precision" : 0,
+          "generator" : "assigned",
+          "isRelated" : false,
+          "scale" : 0
+        }, {
+          "fieldName" : "estimatedSale",
+          "type" : "integer",
+          "fullyQualifiedType" : "integer",
+          "columnName" : "ESTIMATED_SALE",
+          "isPrimaryKey" : false,
+          "notNull" : false,
+          "length" : 0,
+          "precision" : 10,
+          "generator" : "assigned",
+          "isRelated" : false,
+          "scale" : 0
+        }, {
+          "fieldName" : "expectedCloseDate",
+          "type" : "date",
+          "fullyQualifiedType" : "date",
+          "columnName" : "EXPECTED_CLOSE_DATE",
+          "isPrimaryKey" : false,
+          "notNull" : false,
+          "length" : 0,
+          "precision" : 0,
+          "generator" : "assigned",
+          "isRelated" : false,
+          "scale" : 0
+        }, {
+          "fieldName" : "isSalesConverted",
+          "type" : "boolean",
+          "fullyQualifiedType" : "boolean",
+          "columnName" : "IS_SALES_CONVERTED",
+          "isPrimaryKey" : false,
+          "notNull" : false,
+          "length" : 0,
+          "precision" : 1,
+          "generator" : "assigned",
+          "isRelated" : false,
+          "scale" : 0
+        } ]
+      }, {
+        "fieldName" : "id",
+        "type" : "integer",
+        "fullyQualifiedType" : "integer",
+        "columnName" : "ID",
+        "isPrimaryKey" : true,
+        "notNull" : true,
+        "length" : 0,
+        "precision" : 10,
+        "generator" : "identity",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "entryDate",
+        "type" : "date",
+        "fullyQualifiedType" : "date",
+        "columnName" : "ENTRY_DATE",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 0,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "sales",
+        "type" : "integer",
+        "fullyQualifiedType" : "integer",
+        "columnName" : "SALES",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 0,
+        "precision" : 10,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "isRenewal",
+        "type" : "boolean",
+        "fullyQualifiedType" : "boolean",
+        "columnName" : "IS_RENEWAL",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 0,
+        "precision" : 1,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "comments",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "COMMENTS",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 555,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "renewalPeriod",
+        "type" : "integer",
+        "fullyQualifiedType" : "integer",
+        "columnName" : "RENEWAL_PERIOD",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 0,
+        "precision" : 10,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      } ],
+      "entityName" : "Sales",
+      "fullyQualifiedName" : "com.wavemaker.salesvision_prism.salesvision.Sales",
+      "tableType" : "TABLE",
+      "primaryFields" : [ "id" ]
+    },
+    "isDefault" : true,
+    "bindCount" : 5,
+    "tableName" : "SALES",
+    "tableType" : "TABLE",
+    "properties" : [ "products", "quotes" ],
+    "relatedTables" : [ {
+      "columnName" : "products",
+      "relationName" : "products",
+      "type" : "Products",
+      "watchOn" : "SalesVisionProductsData",
+      "package" : "com.wavemaker.salesvision_prism.salesvision.Sales"
+    }, {
+      "columnName" : "quotes",
+      "relationName" : "quotes",
+      "type" : "Quotes",
+      "watchOn" : "SalesVisionQuotesData",
+      "package" : "com.wavemaker.salesvision_prism.salesvision.Sales"
+    } ],
+    "filterFields" : { },
+    "filterExpressions" : {
+      "condition" : "AND",
+      "rules" : [ {
+        "target" : "products.name",
+        "type" : "string",
+        "matchMode" : "exact",
+        "value" : "bind:Widgets.SalesFilter1.filterWidgets.products.displayValue",
+        "required" : false,
+        "secondvalue" : "",
+        "isFirst" : true
+      }, {
+        "target" : "quotes.repId",
+        "type" : "integer",
+        "matchMode" : "exact",
+        "value" : "bind:Variables.loggedInUser.dataSet.id",
+        "required" : false,
+        "secondvalue" : "",
+        "isFirst" : true
+      }, {
+        "target" : "renewalPeriod",
+        "type" : "integer",
+        "matchMode" : "lessthanequal",
+        "value" : 30,
+        "required" : false,
+        "secondvalue" : ""
+      } ]
+    },
+    "package" : "com.wavemaker.salesvision_prism.salesvision.Sales"
+  },
+  "GetExistingCustomers" : {
+    "_id" : "wm-SalesVisionSalesData-wm.LiveVariable-1582630154647",
+    "name" : "GetExistingCustomers",
+    "owner" : "Page",
+    "category" : "wm.LiveVariable",
+    "dataBinding" : [ ],
+    "operation" : "read",
+    "dataSet" : [ ],
+    "type" : "Sales",
+    "isList" : true,
+    "saveInPhonegap" : false,
+    "maxResults" : 10,
+    "designMaxResults" : 10,
+    "inFlightBehavior" : "executeLast",
+    "startUpdate" : true,
+    "autoUpdate" : false,
+    "transformationRequired" : false,
+    "liveSource" : "SalesVision",
+    "ignoreCase" : true,
+    "matchMode" : "startignorecase",
+    "orderBy" : "id asc",
+    "propertiesMap" : {
+      "columns" : [ {
+        "fieldName" : "products",
+        "type" : "integer",
+        "fullyQualifiedType" : "integer",
+        "columnName" : "PRODUCT_ID",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 0,
+        "precision" : 10,
+        "generator" : "assigned",
+        "isRelated" : true,
+        "relatedTableName" : "PRODUCTS",
+        "relatedEntityName" : "Products",
+        "relatedColumnName" : "productId",
+        "relatedFieldName" : "products.id",
+        "isList" : false,
+        "targetTable" : "PRODUCTS",
+        "scale" : 0,
+        "columns" : [ {
+          "fieldName" : "id",
+          "type" : "integer",
+          "fullyQualifiedType" : "integer",
+          "columnName" : "ID",
+          "isPrimaryKey" : true,
+          "notNull" : true,
+          "length" : 0,
+          "precision" : 10,
+          "generator" : "identity",
+          "isRelated" : false,
+          "scale" : 0
+        }, {
+          "fieldName" : "name",
+          "type" : "string",
+          "fullyQualifiedType" : "string",
+          "columnName" : "NAME",
+          "isPrimaryKey" : false,
+          "notNull" : true,
+          "length" : 40,
+          "precision" : 0,
+          "generator" : "assigned",
+          "isRelated" : false,
+          "scale" : 0
+        } ]
+      }, {
+        "fieldName" : "quotes",
+        "type" : "integer",
+        "fullyQualifiedType" : "integer",
+        "columnName" : "QUOTE_ID",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 0,
+        "precision" : 10,
+        "generator" : "assigned",
+        "isRelated" : true,
+        "relatedTableName" : "QUOTES",
+        "relatedEntityName" : "Quotes",
+        "relatedColumnName" : "quoteId",
+        "relatedFieldName" : "quotes.id",
+        "isList" : false,
+        "targetTable" : "QUOTES",
+        "scale" : 0,
+        "columns" : [ {
+          "fieldName" : "reps",
+          "type" : "integer",
+          "fullyQualifiedType" : "integer",
+          "columnName" : "REP_ID",
+          "isPrimaryKey" : false,
+          "notNull" : false,
+          "length" : 0,
+          "precision" : 10,
+          "generator" : "assigned",
+          "isRelated" : true,
+          "relatedColumnName" : "repId",
+          "targetTable" : "REPS",
+          "scale" : 0
+        }, {
+          "fieldName" : "customers",
+          "type" : "integer",
+          "fullyQualifiedType" : "integer",
+          "columnName" : "CUSTOMER_ID",
+          "isPrimaryKey" : false,
+          "notNull" : false,
+          "length" : 0,
+          "precision" : 10,
+          "generator" : "assigned",
+          "isRelated" : true,
+          "relatedColumnName" : "customerId",
+          "targetTable" : "CUSTOMERS",
+          "scale" : 0
+        }, {
+          "fieldName" : "products",
+          "type" : "integer",
+          "fullyQualifiedType" : "integer",
+          "columnName" : "PRODUCT_ID",
+          "isPrimaryKey" : false,
+          "notNull" : false,
+          "length" : 0,
+          "precision" : 10,
+          "generator" : "assigned",
+          "isRelated" : true,
+          "relatedColumnName" : "productId",
+          "targetTable" : "PRODUCTS",
+          "scale" : 0
+        }, {
+          "fieldName" : "quoteStatus",
+          "type" : "integer",
+          "fullyQualifiedType" : "integer",
+          "columnName" : "QUOTE_STATUS_REF",
+          "isPrimaryKey" : false,
+          "notNull" : false,
+          "length" : 0,
+          "precision" : 10,
+          "generator" : "assigned",
+          "isRelated" : true,
+          "relatedColumnName" : "quoteStatusRef",
+          "targetTable" : "QUOTE_STATUS",
+          "scale" : 0
+        }, {
+          "fieldName" : "id",
+          "type" : "integer",
+          "fullyQualifiedType" : "integer",
+          "columnName" : "ID",
+          "isPrimaryKey" : true,
+          "notNull" : true,
+          "length" : 0,
+          "precision" : 10,
+          "generator" : "identity",
+          "isRelated" : false,
+          "scale" : 0
+        }, {
+          "fieldName" : "entryDate",
+          "type" : "date",
+          "fullyQualifiedType" : "date",
+          "columnName" : "ENTRY_DATE",
+          "isPrimaryKey" : false,
+          "notNull" : false,
+          "length" : 0,
+          "precision" : 0,
+          "generator" : "assigned",
+          "isRelated" : false,
+          "scale" : 0
+        }, {
+          "fieldName" : "estimatedSale",
+          "type" : "integer",
+          "fullyQualifiedType" : "integer",
+          "columnName" : "ESTIMATED_SALE",
+          "isPrimaryKey" : false,
+          "notNull" : false,
+          "length" : 0,
+          "precision" : 10,
+          "generator" : "assigned",
+          "isRelated" : false,
+          "scale" : 0
+        }, {
+          "fieldName" : "expectedCloseDate",
+          "type" : "date",
+          "fullyQualifiedType" : "date",
+          "columnName" : "EXPECTED_CLOSE_DATE",
+          "isPrimaryKey" : false,
+          "notNull" : false,
+          "length" : 0,
+          "precision" : 0,
+          "generator" : "assigned",
+          "isRelated" : false,
+          "scale" : 0
+        }, {
+          "fieldName" : "isSalesConverted",
+          "type" : "boolean",
+          "fullyQualifiedType" : "boolean",
+          "columnName" : "IS_SALES_CONVERTED",
+          "isPrimaryKey" : false,
+          "notNull" : false,
+          "length" : 0,
+          "precision" : 1,
+          "generator" : "assigned",
+          "isRelated" : false,
+          "scale" : 0
+        } ]
+      }, {
+        "fieldName" : "id",
+        "type" : "integer",
+        "fullyQualifiedType" : "integer",
+        "columnName" : "ID",
+        "isPrimaryKey" : true,
+        "notNull" : true,
+        "length" : 0,
+        "precision" : 10,
+        "generator" : "identity",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "entryDate",
+        "type" : "date",
+        "fullyQualifiedType" : "date",
+        "columnName" : "ENTRY_DATE",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 0,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "sales",
+        "type" : "integer",
+        "fullyQualifiedType" : "integer",
+        "columnName" : "SALES",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 0,
+        "precision" : 10,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "isRenewal",
+        "type" : "boolean",
+        "fullyQualifiedType" : "boolean",
+        "columnName" : "IS_RENEWAL",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 0,
+        "precision" : 1,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "comments",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "COMMENTS",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 555,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "renewalPeriod",
+        "type" : "integer",
+        "fullyQualifiedType" : "integer",
+        "columnName" : "RENEWAL_PERIOD",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 0,
+        "precision" : 10,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      } ],
+      "entityName" : "Sales",
+      "fullyQualifiedName" : "com.salesvision.salesvision.Sales",
+      "tableType" : "TABLE",
+      "primaryFields" : [ "id" ]
+    },
+    "isDefault" : true,
+    "bindCount" : 1,
+    "tableName" : "SALES",
+    "tableType" : "TABLE",
+    "properties" : [ "products", "quotes" ],
+    "relatedTables" : [ {
+      "columnName" : "products",
+      "relationName" : "products",
+      "type" : "Products",
+      "watchOn" : "SalesVisionProductsData",
+      "package" : "com.salesvision.salesvision.Sales"
+    }, {
+      "columnName" : "quotes",
+      "relationName" : "quotes",
+      "type" : "Quotes",
+      "watchOn" : "SalesVisionQuotesData",
+      "package" : "com.salesvision.salesvision.Sales"
+    } ],
+    "filterFields" : { },
+    "filterExpressions" : {
+      "condition" : "AND",
+      "rules" : [ {
+        "target" : "quotes.quoteStatus.id",
+        "type" : "integer",
+        "matchMode" : "exact",
+        "value" : 6,
+        "required" : false,
+        "secondvalue" : "",
+        "isFirst" : true
+      }, {
+        "condition" : "OR",
+        "rules" : [ {
+          "target" : "quotes.repId",
+          "type" : "integer",
+          "matchMode" : "exact",
+          "value" : "bind:(Variables.loggedInUser.dataSet.roles[0]=='manager')?null:Variables.loggedInUser.dataSet.id",
+          "required" : false,
+          "secondvalue" : "",
+          "isFirst" : true
+        }, {
+          "target" : "quotes.reps.reportingHead",
+          "type" : "integer",
+          "matchMode" : "exact",
+          "value" : "bind:(Variables.loggedInUser.dataSet.roles[0]=='manager')?Variables.loggedInUser.dataSet.id:null",
+          "required" : false,
+          "secondvalue" : "",
+          "isFirst" : true
+        } ]
+      }, {
+        "target" : "quotes.reps.channelType",
+        "type" : "integer",
+        "matchMode" : "exact",
+        "value" : 2,
+        "required" : false,
+        "secondvalue" : ""
+      } ]
+    },
+    "package" : "com.salesvision.salesvision.Sales"
+  },
+  "qrCustomerDetails" : {
+    "_id" : "wm-qrCustomerDetails-wm.ServiceVariable-1764839097046",
+    "name" : "qrCustomerDetails",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "selectedProductId",
+      "value" : "bind:Variables.CustomerSales.dataSet[$i].productId",
+      "type" : "string"
+    } ],
+    "type" : "com.wavemaker.salesvision_prism.salesvision.models.query.QrGetCustomerDetailsResponse",
+    "service" : "SalesVision",
+    "operation" : "executeQrGetCustomerDetails",
+    "operationId" : "QueryExecutionController_executeQrGetCustomerDetails",
+    "operationType" : "get",
+    "serviceType" : "DataService",
+    "dataSet" : [ ],
+    "isList" : true,
+    "maxResults" : 20,
+    "onSuccess" : "qrCustomerDetailsonSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : true,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "QueryExecution"
+  },
+  "tableDataPolicyRenewals" : {
+    "_id" : "wm-tableDataPolicyRenewals-wm.Variable-1763032449227",
+    "name" : "tableDataPolicyRenewals",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "Customer Name" : "Rhodes",
+      "Products Name" : "Life insurance",
+      "Sales" : "$3,400",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Wolfe",
+      "Products Name" : "Home insurance",
+      "Sales" : "$6,200",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Salazar",
+      "Products Name" : "Fidelity Bonds",
+      "Sales" : "$6,300",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Delgado",
+      "Products Name" : "Mortgage insurance",
+      "Sales" : "$4,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Stricklan",
+      "Products Name" : "Health Secure",
+      "Sales" : "$5,800",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Saunders",
+      "Products Name" : "Car Insurance",
+      "Sales" : "$5,000",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Wise",
+      "Products Name" : "Life insurance",
+      "Sales" : "$2,200",
+      "Renewal Period" : 30
+    }, {
+      "Customer Name" : "Buckner",
+      "Products Name" : "Aviation Insurance",
+      "Sales" : "$2,200",
+      "Renewal Period" : 10
+    }, {
+      "Customer Name" : "Brown",
+      "Products Name" : "Home insurance",
+      "Sales" : "$7,300",
+      "Renewal Period" : 1
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  }
+}

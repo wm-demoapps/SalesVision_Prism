@@ -1,0 +1,1 @@
+export default {"salesvision":["sv-logout","sv-awards","sv-reps","sv-locationpin","sv-share","sv-Save","sv-calendar","sv-wave","sv-Search","sv-down-arrow","sv-reset-clock","sv-like","sv-graph-up","sv-graph-down","sv-multiple-users","sv-user","sv-employee","sv-receipt-tax","sv-home"]}

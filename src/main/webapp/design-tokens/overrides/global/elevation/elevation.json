@@ -1,0 +1,18 @@
+{
+  "elevation" : {
+    "shadow" : {
+      "1" : {
+        "value" : "0px 4px 40px 0px rgba(0, 72, 82, 0.08)"
+      },
+      "2" : {
+        "value" : "0px 4px 20px rgba(0, 72, 82, 0.08)"
+      },
+      "3" : {
+        "value" : "1px 1px 20px 0px rgba(0, 0, 0, 0.2)"
+      },
+      "multiple-1" : {
+        "value" : "0 1px 1px #F0F0F0, 0 3px 6px -5px #BBB"
+      }
+    }
+  }
+}

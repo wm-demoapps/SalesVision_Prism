@@ -1,0 +1,61 @@
+<wm-page layouttype="one-column" columns="1" name="page1" pagetitle="Login">
+    <wm-content name="content1" height="100%">
+        <wm-page-content columnwidth="12" name="column1" class="page-login overflow-y-auto">
+
+            <wm-container direction="column" alignment="middle-center" gap="24" width="fill" height="100vh"
+                name="loginContainer" variant="bg-primary" class="container-bg-primary"
+                padding="12px unset unset unset">
+                <wm-container direction="column" alignment="middle-center" width="100%" name="containerLogo"
+                    variant="default" wrap="false">
+                    <wm-picture name="pictureLogo" picturesource="resources/images/logos/Logo-white.png"></wm-picture>
+                </wm-container>
+                <wm-container direction="row" alignment="top-center" gap="4" width="fill" name="loginContainerMain"
+                    variant="default">
+                    <wm-container name="loginContentColumn" direction="column" alignment="middle-center" gap="0"
+                        width="33%" class="container-bg-white" variant="bg-white" padding="18px unset unset unset">
+                        <wm-label name="label1" caption="User Login" horizontalalign="center" class="label-h2-medium"
+                            variant="h2-medium"></wm-label>
+                        <wm-login name="loginForm" title="" autocomplete="nofill" height="100%" width="100%">
+                            <wm-form name="form1">
+                                <wm-container direction="column" alignment="top-center" gap="12" width="fill"
+                                    name="containerlayout" variant="default" class="app-container-default"
+                                    padding="unset 8px">
+                                    <wm-container direction="row" alignment="middle-left" gap="12" width="fill"
+                                        name="containerusernamemain" variant="default" class="app-container-default">
+                                        <wm-icon name="icon1" iconclass="wi wi-user" variant="sm-2" class="icon-sm-2">
+                                        </wm-icon>
+                                        <wm-text placeholder="Username" name="j_username" class="form-h-sm" width="100%"
+                                            autocomplete="false" autocorrect="off" autocapitalize="off"
+                                            updateon="default" required="true" variant="h-sm" datavalue="sally.jones">
+                                        </wm-text>
+                                    </wm-container>
+                                    <wm-container direction="row" alignment="middle-center" gap="12" width="fill"
+                                        name="containerpasswordmain" variant="default" class="app-container-default">
+                                        <wm-icon name="icon1" iconclass="wi wi-key" class="icon-sm-2" variant="sm-2">
+                                        </wm-icon>
+                                        <wm-text type="password" name="j_password" placeholder="Password"
+                                            class="app-login-passworØd form-h-sm" width="100%" autocomplete="true"
+                                            autocorrect="off" autocapitalize="off" updateon="default" required="true"
+                                            variant="h-sm" datavalue="wavemaker"></wm-text>
+                                    </wm-container>
+                                    <wm-container direction="row" alignment="middle-left" gap="4" width="fill"
+                                        name="containerrememberme" variant="default" class="app-container-default"
+                                        padding="10px unset">
+                                        <wm-checkbox caption="Remember me" name="j_rememberme" class="checkbox-small">
+                                        </wm-checkbox>
+                                    </wm-container>
+                                    <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                        name="containerloginbutton" variant="default" class="app-container-default">
+                                        <wm-button type="submit" caption="Login" width="100%"
+                                            class="btn-filled btn-primary" name="loginButton" fontsize="1.2"
+                                            fontunit="em" variant="filled:primary"></wm-button>
+                                    </wm-container>
+                                </wm-container>
+                            </wm-form>
+                        </wm-login>
+                    </wm-container>
+                </wm-container>
+            </wm-container>
+        </wm-page-content>
+    </wm-content>
+</wm-page>

@@ -1,0 +1,27 @@
+{
+  "icon" : {
+    "appearances" : {
+      "default" : {
+        "variantGroups" : {
+          "size" : {
+            "xs" : {
+              "color" : {
+                "value" : "{color.on-surface.variant.@.value}"
+              }
+            },
+            "4x" : {
+              "color" : {
+                "value" : "{color.on-surface.variant.@.value}"
+              }
+            },
+            "sm" : {
+              "color" : {
+                "value" : "{color.on-surface.variant.@.value}"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

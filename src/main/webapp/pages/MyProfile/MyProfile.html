@@ -1,0 +1,220 @@
+<wm-page name="page" pagetitle="My Profile">
+    <wm-left-panel columnwidth="2" content="leftnav" name="leftpanel" navheight="full" navtype="drawer"></wm-left-panel>
+    <wm-content name="content">
+        <wm-header content="header" name="header"></wm-header>
+        <wm-page-content columnwidth="12" name="pagecontent">
+            <wm-container direction="column" alignment="top-left" gap="20" width="fill" name="container30_1"
+                wrap="false">
+                <wm-container direction="row" alignment="middle-left" width="fill" name="container1"
+                    class="container-bg-white-elevated" variant="bg-white-elevated" gap="12">
+                    <wm-container direction="row" alignment="middle-center" gap="0" name="container2"
+                        class="app-container-default col-lg-4" variant="default" padding="12px" clipcontent="false">
+                        <wm-container direction="row" alignment="middle-left" gap="8" width="fill" name="container6"
+                            class="app-container-default border-end border-2" variant="default" height="hug">
+                            <wm-picture resizemode="contain" name="picture1" class="img-circle" variant="default:circle"
+                                picturesource="bind:Variables.LoggedInUserREPS.dataSet[$i].picurl" width="80px"
+                                height="80px"></wm-picture>
+                            <wm-container direction="column" alignment="middle-left" gap="4" width="hug"
+                                class="app-container-default " variant="default" name="container7" wrap="false"
+                                height="80px" padding="unset 16px unset unset" clipcontent="false">
+                                <wm-label padding="unset" class="label-h3-bold " type="p" name="name"
+                                    variant="default:p" caption="bind:Variables.LoggedInUserREPS.dataSet[$i].name">
+                                </wm-label>
+                                <wm-label padding="unset" class="h4 text-primary " type="p" variant="default:p"
+                                    name="role" caption="bind:Variables.LoggedInUserREPS.dataSet[$i].channels.name">
+                                </wm-label>
+                            </wm-container>
+                        </wm-container>
+                    </wm-container>
+                    <wm-container direction="column" alignment="middle-left" gap="0"
+                        class="app-container-default col-lg-4" variant="default" name="container5" wrap="false"
+                        height="fill" padding="12px" clipcontent="false">
+                        <wm-container direction="row" alignment="middle-left" gap="4" width="fill" name="container42"
+                            class="app-container-default border-end border-2" variant="default" wrap="false"
+                            height="80px" padding="unset 16px unset unset">
+                            <wm-container direction="column" alignment="middle-left" gap="4" width="hug"
+                                name="container8" class="app-container-default" variant="default" wrap="false"
+                                height="fill">
+                                <wm-label padding="unset" class="label-h6-medium" type="p" name="Phone"
+                                    variant="default:p" caption="Phone"></wm-label>
+                                <wm-label padding="unset" class="label-h6-medium" type="p" variant="default:p"
+                                    name="Email" caption="Email"></wm-label>
+                                <wm-label padding="unset" class="label-h6-medium " type="p" variant="default:p"
+                                    name="Location" caption="Location"></wm-label>
+                            </wm-container>
+                            <wm-container direction="column" alignment="middle-left" gap="4" width="fill"
+                                class="app-container-default " variant="default" name="container9" height="fill"
+                                wrap="false">
+                                <wm-label padding="unset" class="label-p h6 " type="p" variant="default:p"
+                                    caption="bind:&quot;: &quot; + Variables.LoggedInUserREPS.dataSet[$i].phone"
+                                    name="label9"></wm-label>
+                                <wm-label padding="unset" class="label-p h6 " type="p" variant="default:p"
+                                    caption="bind:&quot;: &quot; + Variables.LoggedInUserREPS.dataSet[$i].email"
+                                    name="label10"></wm-label>
+                                <wm-label padding="unset" class="label-p h6 " type="p" variant="default:p"
+                                    caption="bind:&quot;: &quot; +Variables.LoggedInUserREPS.dataSet[$i].states.name"
+                                    name="label11"></wm-label>
+                            </wm-container>
+                        </wm-container>
+                    </wm-container>
+                    <wm-container direction="row" alignment="top-left" gap="4" class="app-container-default col-lg-4"
+                        variant="default" name="container3" height="fill" clipcontent="false">
+                        <wm-container direction="row" alignment="middle-center" gap="4" width="fill"
+                            class="app-container-default" variant="default" name="container4" height="fill"
+                            padding="12px">
+                            <wm-container direction="row" alignment="middle-left" gap="4" width="fill"
+                                class="app-container-default " variant="default" name="container11" height="80px">
+                                <wm-container direction="row" alignment="top-left" gap="8" width="fill"
+                                    name="container10" class="app-container-default" variant="default" height="fill"
+                                    wrap="false">
+                                    <wm-label padding="unset" class="label-h6-medium " type="p" variant="default:p"
+                                        caption="Office Address" name="label12" width="100%"></wm-label>
+                                    <wm-label padding="unset" class="label-p h6 " type="p" variant="default:p"
+                                        caption="bind:&quot;: &quot; + Variables.LoggedInUserREPS.dataSet[$i].officeAddress"
+                                        name="label13"></wm-label>
+                                </wm-container>
+                            </wm-container>
+                        </wm-container>
+                    </wm-container>
+                </wm-container>
+                <wm-container direction="row" alignment="top-left" gap="20" width="fill" name="container12"
+                    class="app-container-default" variant="default" height="hug">
+                    <wm-container direction="row" alignment="top-left" gap="4" width="33%" name="container13"
+                        class="container-bg-white-elevated" variant="bg-white-elevated" height="fill">
+                        <wm-panel iconclass="" autoclose="outsideClick" title="GOALS" name="panelGoals"
+                            class="panel-table" variant="table">
+                            <wm-panel-footer name="panel_footer1">
+                                <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                    name="container20_1" class="app-container-default" variant="default">
+                                    <wm-container direction="row" alignment="middle-left" gap="4" width="fill"
+                                        name="container22_1" class="app-container-default" variant="default"
+                                        height="fill">
+                                        <wm-icon name="icon1"
+                                            class="icon-bg-primary icon-bg-xss-success2 icon-bg-xs-success2"
+                                            variant="bg-xs-success2" iconclass="wi wi-lens"></wm-icon>
+                                        <wm-container direction="column" alignment="middle-left" gap="4" width="fill"
+                                            name="container25" class="app-container-default" variant="default"
+                                            wrap="false" height="fill">
+                                            <wm-label padding="unset" class="p label-p bold" type="p" name="label12_1"
+                                                variant="default:p" caption="Sales Target"></wm-label>
+                                            <wm-label padding="unset" class="p label-p" type="p" variant="default:p"
+                                                name="label13_1"
+                                                caption="bind:Variables.weeklySalesTarget.dataSet.dataValue*4 | toCurrency: '$'">
+                                            </wm-label>
+                                        </wm-container>
+                                    </wm-container>
+                                    <wm-container direction="row" alignment="middle-left" gap="4" width="fill"
+                                        class="app-container-default" variant="default" name="container23"
+                                        height="fill">
+                                        <wm-icon class="icon-bg-secondary icon-bg-xss-primary icon-bg-xs-primary"
+                                            variant="bg-xs-primary" name="icon3" iconclass="wi wi-lens"></wm-icon>
+                                        <wm-container direction="column" alignment="middle-left" gap="4" width="fill"
+                                            class="app-container-default" variant="default" wrap="false"
+                                            name="container26">
+                                            <wm-label padding="unset" class="p label-p bold" type="p"
+                                                variant="default:p" name="label14" caption="Target Achieved"></wm-label>
+                                            <wm-label padding="unset" class="p label-p" type="p" variant="default:p"
+                                                name="label15"
+                                                caption="bind:Variables.QVGetSalesSum.dataSet.salesSum?Variables.QVGetSalesSum.dataSet.salesSum :'0' | toCurrency: '$'">
+                                            </wm-label>
+                                        </wm-container>
+                                    </wm-container>
+                                </wm-container>
+                            </wm-panel-footer>
+                            <wm-container direction="row" alignment="middle-center" gap="4" width="fill"
+                                name="container19_1" class="app-container-default" variant="default">
+                                <wm-progress-circle width="200px" height="200px" name="progress_circle_goals"
+                                    class="app-progress circle progress-circle-default" variant="filled:default"
+                                    subtitle="Achieved"
+                                    datavalue="bind:(Variables.QVGetSalesSum.dataSet.salesSum*100)/(Variables.weeklySalesTarget.dataSet.dataValue*4*Variables.QVGetSalesSum.dataSet.repCount)">
+                                </wm-progress-circle>
+                            </wm-container>
+                        </wm-panel>
+                    </wm-container>
+                    <wm-container direction="column" alignment="top-left" gap="24" width="66%"
+                        class="app-container-default" variant="default" name="container16" height="fill">
+                        <wm-container direction="row" alignment="top-left" gap="24" width="fill" name="container18"
+                            class="app-container-default" variant="default" wrap="false" height="fill">
+                            <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container20"
+                                class="container-bg-white-elevated p-6" variant="bg-white-elevated" height="fill">
+                                <wm-container direction="column" alignment="middle-left" gap="4" width="64%"
+                                    name="container25_1" class="app-container-default" variant="default" height="fill"
+                                    wrap="false">
+                                    <wm-label padding="unset" class="fs-label-large" type="p" variant="h4-semibold-info"
+                                        caption="Monthly Commission" name="label15_1"></wm-label>
+                                    <wm-label padding="unset" class="h1 text-primary" type="p" variant="default:h1"
+                                        caption="$10K" name="label16"></wm-label>
+                                </wm-container>
+                                <wm-container direction="column" alignment="middle-center" gap="4" width="33%"
+                                    class="app-container-default" variant="default" name="container26_1" height="fill"
+                                    wrap="false">
+                                    <wm-progress-circle width="100%" height="100%" name="progress_circle2"
+                                        class="app-progress circle progress-circle-default" variant="filled:default"
+                                        datavalue="bind:(Variables.QVGetSalesSum.dataSet.salesSum*100)/(Variables.weeklySalesTarget.dataSet.dataValue*4*Variables.QVGetSalesSum.dataSet.repCount)"
+                                        subtitle="Achieved"></wm-progress-circle>
+                                    <wm-label padding="unset" class="fs-label-small" type="p" variant="default:h6"
+                                        caption="8 days to go" name="label19"></wm-label>
+                                </wm-container>
+                            </wm-container>
+                            <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                class="container-bg-white-elevated  p-6" variant="bg-white-elevated" name="container22"
+                                height="fill">
+                                <wm-container direction="column" alignment="middle-left" gap="4" width="64%"
+                                    class="app-container-default" variant="default" height="fill" name="container29"
+                                    wrap="false">
+                                    <wm-label padding="unset" class="fs-label-large" type="p" variant="h4-bold"
+                                        caption="Quarterly Bonus" name="label17"></wm-label>
+                                    <wm-label padding="unset" class="h1 text-primary" type="p" variant="default:h1"
+                                        caption="$50K" name="label18"></wm-label>
+                                </wm-container>
+                                <wm-container direction="column" alignment="middle-center" gap="4" width="33%"
+                                    class="app-container-default" variant="default" height="fill" name="container30"
+                                    wrap="false">
+                                    <wm-progress-circle width="100%" height="100%"
+                                        class="app-progress circle progress-circle-default" variant="filled:default"
+                                        name="progress_circle3"
+                                        datavalue="bind:(Variables.GetQVQuarterlySum.dataSet.salesSum*100)/(Variables.weeklySalesTarget.dataSet.dataValue*4*Variables.GetQVQuarterlySum.dataSet.repCount)"
+                                        subtitle="Achieved"></wm-progress-circle>
+                                    <wm-label padding="unset" class="fs-label-small" type="p" variant="default:h6"
+                                        caption="8 days to go" name="label20"></wm-label>
+                                </wm-container>
+                            </wm-container>
+                        </wm-container>
+                        <wm-container direction="column" alignment="top-left" gap="4" width="fill"
+                            class="container-bg-white-elevated p-3" variant="bg-white-elevated" wrap="false"
+                            name="container19" height="fill">
+                            <wm-label padding="unset" caption="My Badges" class="label-h4-black" type="p"
+                                name="label23_1" variant="h4-black"></wm-label>
+                            <wm-list listclass="list-group" itemclass="list-group-item" template="true"
+                                template-name="Contact List" itemsperrow="xs-1 sm-2 md-3 lg-3" datafield="All Fields"
+                                statehandler="URL" name="BadgesList1"
+                                dataset="bind:Variables.SalesVisionBadgesData.dataSet" navigation="Inline"
+                                direction="horizontal" title="" navigationalign="left" width="100%" height="100%"
+                                variant="badges" class="list-badges panel-no-shadow">
+                                <wm-listtemplate layout="inline" name="listtemplate1">
+                                    <wm-container
+                                        class="app-container-default bordered border p-2 rounded-1 border-light-subtle"
+                                        name="containerbadgeslist" variant="default" alignment="middle-center"
+                                        direction="column" gap="6" wrap="false" height="fill" width="100%">
+                                        <wm-picture height="90px" name="Picture" shape="circle"
+                                            picturesource="bind:Variables.SalesVisionBadgesData.dataSet[$i].badgeicon"
+                                            class="media-object img-rounded" variant="default:rounded"
+                                            resizemode="contain"></wm-picture>
+                                        <wm-label class="p" name="Name"
+                                            caption="bind:Variables.SalesVisionBadgesData.dataSet[$i].badgename"
+                                            fontunit="em" padding="unset unset unset 1.25em" variant="default:p">
+                                        </wm-label>
+                                        <wm-label class="p"
+                                            caption="bind:Variables.SalesVisionBadgesData.dataSet[$i].receivedDate"
+                                            fontunit="em" padding="unset unset unset 1.25em" variant="default:p"
+                                            name="label23"></wm-label>
+                                    </wm-container>
+                                </wm-listtemplate>
+                            </wm-list>
+                        </wm-container>
+                    </wm-container>
+                </wm-container>
+            </wm-container>
+        </wm-page-content>
+    </wm-content>
+</wm-page>

@@ -1,0 +1,29 @@
+{
+  "page": {
+    "mapping": {
+      "content": {
+        "padding": {
+          "value": "var(--wm-space-6) var(--wm-space-8)"
+        }
+      }
+    },
+    "appearances": {
+      "login": {
+        "mapping": {
+          "content": {
+            "padding": {
+              "value": "{space.0.value}"
+            }
+          }
+        }
+      }
+    },
+    "meta": {
+      "appearances": {
+        "login": {
+          "source": "user"
+        }
+      }
+    }
+  }
+}

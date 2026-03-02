@@ -1,0 +1,25 @@
+<wm-partial name="leftnav" type="leftnav">
+    <wm-container direction="row" alignment="middle-center" width="fill" name="container1" variant="default:"
+        height="hug" show="true" padding="unset unset 40px unset">
+        <wm-picture resizemode="cover" name="picture1" variant="default:rounded" class="img-rounded"
+            picturesource="resources/images/logos/SalesVision_Logo1.svg"></wm-picture>
+    </wm-container>
+    <wm-nav name="leftnavigation" type="pills">
+        <wm-nav-item name="list_dashboard">
+            <wm-anchor caption="Dashboard" name="dashboardLink" iconclass="salesvision sv-home"
+                on-click="Actions.goToPage_Dashboard.invoke()" show="true"></wm-anchor>
+        </wm-nav-item>
+        <wm-nav-item name="list_order">
+            <wm-anchor caption="Sales Pipeline" name="salesRepSalePipeline" iconclass="sv-receipt-tax"
+                on-click="Actions.goToPage_SalesPipeline.invoke()"></wm-anchor>
+        </wm-nav-item>
+        <wm-nav-item name="list_inventory">
+            <wm-anchor caption="Customers" name="customerLink" iconclass="sv-employee"
+                on-click="Actions.goToPage_Customers.invoke()"></wm-anchor>
+        </wm-nav-item>
+        <wm-nav-item name="list_support">
+            <wm-anchor caption="My Team" name="myTeamLink" iconclass="sv-user"
+                on-click="Actions.goToPage_MyTeam.invoke()" accessroles="manager"></wm-anchor>
+        </wm-nav-item>
+    </wm-nav>
+</wm-partial>

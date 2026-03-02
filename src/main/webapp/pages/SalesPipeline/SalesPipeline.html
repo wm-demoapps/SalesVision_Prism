@@ -1,0 +1,228 @@
+<wm-page name="page" pagetitle="Sales Pipeline">
+    <wm-left-panel columnwidth="2" name="leftpanel" content="leftnav" navheight="full" navtype="drawer"></wm-left-panel>
+    <wm-content name="content">
+        <wm-header content="header" name="header"></wm-header>
+        <wm-page-content columnwidth="12" name="mainContent" padding="16px">
+            <wm-container direction="column" alignment="top-left" gap="16" name="containerMain"
+                class="app-container-default" variant="default" wrap="false">
+                <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container6"
+                    class="app-container-default" variant="default">
+                    <wm-label padding="unset" name="SalesPipelineslabel" caption="Sales Pipelines" class="h1"
+                        variant="default:h1"></wm-label>
+                </wm-container>
+                <wm-container direction="row" alignment="top-left" gap="20" width="fill" name="container24"
+                    class="app-container-default" variant="default" clipcontent="false">
+                    <wm-container direction="column" alignment="top-left" gap="4" name="containerTable"
+                        class="app-container-default col-lg-8 col-md-8 col-xs-12" variant="default" wrap="false"
+                        clipcontent="false">
+                        <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container6"
+                            class="container-bg-white-elevated" variant="bg-white-elevated"
+                            padding="20px 12px unset 12px">
+                            <wm-table name="salesPipelineTable" title=""
+                                dataset="bind:Variables.SalesVisionQuotesData.dataSet" navigation="Basic"
+                                gridclass="table-border" filtermode="search" showrecordcount="true" statehandler="none"
+                                show="true" searchlabel="Search by customer Name" enablesort="false"
+                                navigationalign="right" variant="default" class="panel-table">
+                                <wm-table-column binding="customers.name" caption="CUSTOMER" widget-type="label"
+                                    edit-widget-type="text" related-entity-name="Customers" show="true" type="string"
+                                    generator="assigned" readonly="true" showineditmode="true">
+                                    <wm-label caption="bind:row.getProperty('customers.name')" class=""
+                                        conditionalclass="" conditionalstyle=""></wm-label>
+                                </wm-table-column>
+                                <wm-table-column binding="quoteStatus.quoteStatus" caption="DEAL STAGE"
+                                    widget-type="label" edit-widget-type="text" related-entity-name="QuoteStatus"
+                                    show="true" type="string" generator="assigned" readonly="true"
+                                    showineditmode="true">
+                                    <wm-label caption="bind:row.getProperty('quoteStatus.quoteStatus')" class=""
+                                        conditionalclass="" conditionalstyle=""></wm-label>
+                                </wm-table-column>
+                                <wm-table-column binding="estimatedSale" caption="DEAL SIZE" widget-type="label"
+                                    width="100px" primary-key="false" edit-widget-type="number" show="true"
+                                    type="integer" generator="assigned" showineditmode="true" readonly="false">
+                                    <wm-label caption="bind:row.getProperty('estimatedSale')" class=""
+                                        conditionalclass="" conditionalstyle=""></wm-label>
+                                </wm-table-column>
+                                <wm-table-column binding="expectedCloseDate" caption="EXPECTED DATE CLOSED"
+                                    widget-type="label" primary-key="false" edit-widget-type="date" show="true"
+                                    type="date" generator="assigned" showineditmode="true" readonly="false">
+                                    <wm-label caption="bind:row.getProperty('expectedCloseDate')" class=""
+                                        conditionalclass="" conditionalstyle=""></wm-label>
+                                </wm-table-column>
+                                <wm-table-column binding="convert" caption="ACTIONS" widget-type="button"
+                                    col-class="btn-convert" edit-widget-type="text" searchable="false" show="true"
+                                    type="string" sortable="false" showineditmode="true" readonly="false">
+                                    <wm-button caption="bind:row.getProperty('convert') || 'Convert'" show="true"
+                                        class="btn-sm btn-primary" iconclass="" on-click="Widgets.createSales.open()"
+                                        conditionalclass="" conditionalstyle=""></wm-button>
+                                </wm-table-column>
+                            </wm-table>
+                        </wm-container>
+                    </wm-container>
+                    <wm-container direction="column" alignment="top-left" gap="24" name="containerCalender"
+                        variant="bg-white-elevated" wrap="false" height="fill"
+                        class="container-bg-white-elevated col-lg-4 col-md-4 col-xs-12" clipcontent="false">
+                        <!-- <wm-container direction="column" alignment="top-center" gap="4" name="container8"
+                            class="container-containerSalePipeline" variant="containerSalePipeline" height="100%"
+                            wrap="false"> -->
+                        <!-- </wm-container> -->
+                        <wm-container direction="column" alignment="top-center" gap="20" name="innercontainerCalender"
+                            wrap="false" class="app-container-default" variant="default" width="fill">
+                            <wm-panel iconclass="" autoclose="outsideClick"
+                                title="bind:&quot;&lt;span class='text-uppercase'&gt; Calendar &lt;/span&gt;&quot;"
+                                name="Calanderpanel" height="100%" class="panel-table" variant="table">
+                                <wm-container direction="column" alignment="top-center" gap="0" width="fill"
+                                    name="container24_1" wrap="false" height="hug" class="app-container-default"
+                                    variant="default">
+                                    <wm-calendar name="calendar" view="month" controls="navigation"
+                                        selectionmode="single" dataset="bind:Variables.getTasks.dataSet"
+                                        calendartype="basic" show="true" eventstart="duedate" width="100%"
+                                        height="400px" on-select="calendarSelect($start, $end, $view, $data)"
+                                        variant="type2" class="calendar-type2 data-table-calendar"></wm-calendar>
+                                </wm-container>
+                            </wm-panel>
+                        </wm-container>
+                        <wm-container direction="column" alignment="middle-left" gap="16" width="fill"
+                            name="containerTasks" class="app-container-default" variant="default" wrap="false"
+                            padding="unset 15px">
+                            <wm-list listclass="list-group" itemclass="list-group-item" template="true"
+                                itemsperrow="xs-1 sm-1 md-1 lg-1" name="TasksList"
+                                dataset="bind:Widgets.calendar.selecteddata" navigation="Scroll"
+                                paginationclass="btn-default" title="Tasks" disableitem="false" statehandler="none"
+                                pagesize="10" variant="tasks" class="list-tasks panel-table" enablereorder="false">
+                                <wm-listtemplate layout="inline" name="listtemplate1">
+                                    <wm-container name="container3" direction="column" gap="4" wrap="false"
+                                        alignment="top-left" width="50%" class="app-container-default"
+                                        variant="default">
+                                        <wm-label name="taskPriority"
+                                            caption="bind:Variables.stvTasksList.dataSet[$i].name" margin="0px unset"
+                                            variant="h5-semibold" class="label-h5-semibold"></wm-label>
+                                        <wm-label caption="bind:App.currentDate" margin="0px unset" name="taskDueDate"
+                                            class="text-muted" variant="text:muted"></wm-label>
+                                    </wm-container>
+                                    <wm-container name="container9" padding="0.5em unset unset unset" direction="row"
+                                        gap="4" alignment="top-right" width="50%" class="app-container-default"
+                                        variant="default">
+                                        <wm-label name="taskContent"
+                                            caption="bind:Variables.stvTasksList.dataSet[$i].priority"
+                                            margin="unset unset 0px unset" fontsize="11" variant="h5-semibold"
+                                            class="bold label-h5-semibold"
+                                            conditionalclass="bind:Variables.stvTasksList.dataSet[$i].priority ===&quot;High Priority&quot;? &quot;text-primary&quot;: Variables.stvTasksList.dataSet[$i].priority ===&quot;Medium Priority&quot;? &quot;text-info&quot;:Variables.stvTasksList.dataSet[$i].priority ===&quot;Low Priority&quot;? &quot;text-danger&quot;:&quot;h6&quot;">
+                                        </wm-label>
+                                    </wm-container>
+                                </wm-listtemplate>
+                            </wm-list>
+                        </wm-container>
+                    </wm-container>
+                </wm-container>
+            </wm-container>
+        </wm-page-content>
+        <!-- <wm-footer content="footer" name="footer"></wm-footer> -->
+    </wm-content>
+    <wm-dialog dialogtype="design-dialog" modal="false" title="Information" iconclass="wi wi-close"
+        name="CongratsOnSales" showheader="false" closable="true" class="modal-dialog modal-xs"
+        on-close="Variables.SalesVisionQuotesData.listRecords()" variant="default:xs">
+        <wm-container name="container7" direction="column" gap="4" wrap="false">
+            <wm-container direction="row" alignment="middle-center" width="fill" name="container13"
+                class="app-container-default mb-5" variant="default">
+                <wm-picture resizemode="cover" name="congratulationPicture1"
+                    picturesource="resources/images/imagelists/Congratulations.png"
+                    pictureplaceholder="resources/images/imagelists/Congratulations.png" padding="unset 8px">
+                </wm-picture>
+            </wm-container>
+            <wm-container direction="row" alignment="middle-center" width="fill" name="container14" variant="default"
+                class="app-container-default mb-1">
+                <wm-label padding="unset" class="label-h3-bold" type="p" name="label9" variant="h3-bold"
+                    caption="Congratulations!"></wm-label>
+            </wm-container>
+            <wm-container direction="row" alignment="middle-center" width="fill" class="app-container-default mb-4"
+                variant="default" name="container25">
+                <wm-label padding="unset" class="label-text-small-muted" type="p" name="label10"
+                    variant="text-small-muted"
+                    caption="bind:Widgets.salesPipelineTable.selecteditem.customers.name+&quot; was Successfully  converted into a client&quot;">
+                </wm-label>
+            </wm-container>
+            <wm-container direction="row" alignment="middle-center" width="fill" name="container16"
+                class="app-container-default" variant="default">
+                <wm-button class="btn-filled btn-primary" caption="Okay!" type="button" margin="unset"
+                    name="Cogratulations" padding="unset 80px"
+                    on-click="Widgets.salesPipelineTable.refreshData();Widgets.CongratsOnSales.close()"
+                    variant="filled:primary"></wm-button>
+            </wm-container>
+        </wm-container>
+    </wm-dialog>
+    <wm-dialog dialogtype="design-dialog" name="createSales" title="Create Sale" iconclass="" modal="true"
+        class="modal-dialog modal-sm btn-filled btn-default" variant="default:sm">
+        <wm-liveform errormessage="" title="" defaultmode="Edit" dataset="bind:Variables.SalesVisionSalesData.dataSet"
+            captionalign="left" captionposition="top" name="CreateSalesLiveForm"
+            on-success="Widgets.CongratsOnSales.open();Widgets.createSales.close();Variables.UpdateQuoteStatusConverted.invoke()"
+            on-beforeservicecall="CreateSalesLiveFormBeforeservicecall($event, $operation, $data, options)"
+            class="panel-no-shadow">
+            <wm-container direction="column" alignment="top-left" gap="24" width="fill" name="container17_1"
+                class="app-container-default" variant="default" wrap="false">
+                <wm-container direction="row" alignment="top-left" gap="16" width="fill" name="container19_1"
+                    class="app-container-default" variant="default" wrap="false">
+                    <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container21"
+                        class="app-container-default" variant="default">
+                        <wm-form-field name="quotes.customers.name" displayname="Customers Name" show="true"
+                            placeholder="Enter value" required="true" type="string" key="quotes.customers.name"
+                            widget="text" inputtype="text"
+                            defaultvalue="bind:Widgets.salesPipelineTable.selecteditem.customers.name" readonly="true">
+                        </wm-form-field>
+                    </wm-container>
+                    <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container21"
+                        class="app-container-default" variant="default">
+                        <wm-form-field name="sales" displayname="Deal Amount" show="true" primary-key="false"
+                            generator="assigned" placeholder="Enter value" required="true" type="integer" key="sales"
+                            widget="number" inputtype="number" readonly="false" step="0"
+                            defaultvalue="bind:Widgets.salesPipelineTable.selecteditem.estimatedSale"></wm-form-field>
+                    </wm-container>
+                </wm-container>
+                <wm-container direction="row" alignment="top-left" gap="16" width="fill" name="container19_1"
+                    class="app-container-default" variant="default" wrap="false">
+                    <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container21"
+                        class="app-container-default" variant="default">
+                        <wm-form-field name="entryDate" displayname="Closing Date" show="true" primary-key="false"
+                            generator="assigned" placeholder="Select date" required="true" type="date" key="entryDate"
+                            widget="date" datepattern="MMM d, yyyy" outputformat="yyyy-MM-dd" readonly="false"
+                            defaultvalue="CURRENT_DATE" showdropdownon="default" dataentrymode="default">
+                        </wm-form-field>
+                    </wm-container>
+                    <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container21"
+                        class="app-container-default" variant="default">
+                        <wm-form-field name="renewalPeriod" displayname="Renewal Days" show="true" primary-key="false"
+                            generator="assigned" placeholder="Enter value" required="false" type="integer"
+                            key="renewalPeriod" widget="number" inputtype="number" readonly="false" step="0">
+                        </wm-form-field>
+                    </wm-container>
+                </wm-container>
+                <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container21"
+                    class="app-container-default" variant="default">
+                    <wm-form-field name="comments" displayname="Comments" show="true" primary-key="false"
+                        generator="assigned" placeholder="Enter value" required="false" type="string" key="comments"
+                        widget="textarea" maxchars="555" readonly="false"></wm-form-field>
+                </wm-container>
+            </wm-container>
+            <wm-form-field name="quotes" displayname="Quotes" matchmode="startignorecase" show="false"
+                primary-key="false" is-related="true" generator="assigned" placeholder="Select value" required="false"
+                type="list" key="quotes" widget="select"
+                filterexpressions="{&quot;condition&quot;:&quot;AND&quot;,&quot;rules&quot;:[{&quot;target&quot;:&quot;&quot;,&quot;type&quot;:&quot;string&quot;,&quot;matchMode&quot;:&quot;anywhereignorecase&quot;,&quot;value&quot;:&quot;&quot;,&quot;required&quot;:false}]}"
+                readonly="false"></wm-form-field>
+            <wm-form-field name="isRenewal" displayname="Is Renewal" show="false" primary-key="false"
+                generator="assigned" required="false" type="boolean" key="isRenewal" viewmodewidget="default"
+                widget="checkbox" readonly="false"
+                defaultvalue="bind:Widgets.CreateSalesLiveForm.formWidgets.renewalPeriod.datavalue? true:false">
+            </wm-form-field>
+            <wm-form-field name="productId" displayname="Product" show="false" placeholder="Enter value" type="string"
+                key="productId" widget="text" inputtype="text"></wm-form-field>
+            <wm-form-field name="id" displayname="Id" show="false" primary-key="true" generator="identity"
+                placeholder="Enter value" required="true" type="integer" key="id" widget="number" inputtype="number"
+                readonly="true" step="0"></wm-form-field>
+            <wm-form-action key="reset" name="reset" display-name="Cancel" show="true" class="btn-filled btn-default"
+                iconclass="" title="Reset" action="reset()" disabled="false" widget-type="button" type="button"
+                update-mode="true"></wm-form-action>
+            <wm-form-action key="save" name="save" display-name="Convert" show="true"
+                class="btn-filled btn-primary ms-2" iconclass="" title="Save" action="" disabled="false"
+                widget-type="button" type="submit" update-mode="true"></wm-form-action>
+        </wm-liveform>
+    </wm-dialog>
+</wm-page>

@@ -1,0 +1,42 @@
+<wm-partial name="header" type="header">
+    <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="containerlayout">
+        <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="containerrow" variant="default"
+            height="fill">
+            <wm-container direction="row" alignment="top-right" gap="4" width="100%" name="containerright"
+                variant="default" wrap="false">
+                <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container4"
+                    class="app-container-default" variant="default" wrap="false" height="fill">
+                    <wm-container direction="row" alignment="center" gap="auto" width="fill" name="container9"
+                        class="app-container-default" variant="default" height="fill" padding="unset unset unset 12px">
+                        <wm-container direction="row" alignment="middle-left" gap="4" width="fill" name="container7"
+                            class="app-container-default" variant="default" wrap="false" height="fill">
+                            <wm-icon name="icon1" class="icon-sm-black" variant="sm-black" iconclass="sv-wave">
+                            </wm-icon>
+                            <wm-label padding="unset" class="fs-label-medium" type="p" name="welcomelabel"
+                                variant="default:p"
+                                caption="bind:&quot;Welcome!&quot; + &quot; &quot; + Variables.LoggedInUserREPS.firstRecord.name">
+                            </wm-label>
+                        </wm-container>
+                        <wm-container direction="column" alignment="middle-right" gap="4" width="fill"
+                            class="app-container-default" variant="default" wrap="false" height="fill"
+                            name="container9_1">
+                            <wm-label padding="unset" class="label-h6-medium" type="p" variant="h6-medium"
+                                caption="bind:Variables.LoggedInUserREPS.firstRecord.name" name="label6"></wm-label>
+                            <wm-label padding="unset" class="label-text-small-muted" type="p" variant="text-small-muted"
+                                caption="bind:Variables.LoggedInUserREPS.firstRecord.role =='user' ? 'Sales Rep' : (Variables.LoggedInUserREPS.firstRecord.role =='manager'? 'Sales Head' : Variables.LoggedInUserREPS.firstRecord.role)"
+                                name="label7"></wm-label>
+                        </wm-container>
+                        <wm-container direction="row" alignment="middle-right" gap="4" width="hug"
+                            class="app-container-default" variant="default" wrap="false" height="fill"
+                            name="container10">
+                            <wm-popover popoverwidth="150" margin="0 0.5em" name="popover2"
+                                iconurl="bind:Variables.LoggedInUserREPS.firstRecord.picurl" caption="" iconwidth="40px"
+                                iconheight="40px" contentsource="partial" content="popover_UserProfile" height="auto"
+                                class="popover-profile" variant="profile"></wm-popover>
+                        </wm-container>
+                    </wm-container>
+                </wm-container>
+            </wm-container>
+        </wm-container>
+    </wm-container>
+</wm-partial>

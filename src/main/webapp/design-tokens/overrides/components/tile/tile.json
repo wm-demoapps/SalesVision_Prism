@@ -1,0 +1,26 @@
+{
+  "tile" : {
+    "appearances" : {
+      "default" : {
+        "variantGroups" : {
+          "status" : {
+            "default" : {
+              "background" : {
+                "value" : "{color.inverse.surface.@.value}"
+              },
+              "padding" : {
+                "value" : "{space.6.value}"
+              },
+              "radius" : {
+                "value" : "{radius.md.value}"
+              },
+              "color" : {
+                "value" : "{color.on-surface.@.value}"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

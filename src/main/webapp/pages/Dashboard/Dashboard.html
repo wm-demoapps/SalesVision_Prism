@@ -1,0 +1,63 @@
+<wm-page name="page" pagetitle="Dashboard"><wm-left-panel columnwidth="2" content="leftnav" name="leftpanel" navheight="full" navtype="drawer"></wm-left-panel>
+<wm-content name="content"><wm-header content="header" name="header"></wm-header>
+<wm-page-content columnwidth="12" name="pagecontent">
+<wm-container direction="column" alignment="middle-center" gap="16" width="fill" name="container18_3" wrap="true" columngap="16" class="app-container-default" variant="default" clipcontent="false">
+<wm-container direction="row" alignment="center" gap="auto" width="fill" name="container3" class="app-container-default" variant="default" wrap="false" height="fill">
+<wm-label padding="unset" class="p h1" type="p" name="labelDashboard" variant="default:h1" caption="Dashboard"></wm-label>
+<wm-switch datavalue="My View" name="MyViewTeamViewSwitch" dataset="My View, Team View" accessroles="Regional Sales Head,manager" on-change="MyViewTeamViewSwitchChange($event, widget, newVal, oldVal)" show="true" class="switch-dashboard switch-secondary col-lg-3 col-md-3 col-xs-4" variant="secondary"></wm-switch></wm-container>
+<wm-container direction="row" alignment="middle-left" width="fill" name="container7" class="app-container-default " variant="default" height="hug" wrap="false" clipcontent="false" gap="20">
+<wm-container direction="row" alignment="middle-left" name="container8" variant="containerSalePipeline" height="fill" class="container-containerSalePipeline col-lg-8 col-md-8 col-xs-12" clipcontent="false">
+<wm-chart type="Area" title="SALES" height="100%" iconclass="" name="salesTrendChart" showxaxis="true" xdomain="Default" offsetright="60" offsettop="15" offsetbottom="25" offsetleft="60" showlegend="hide" show="true" highlightpoints="false" interpolation="cardinal" on-beforerender="chart3Beforerender(widget, chartInstance)" ynumberformat=",r" dataset="bind:Variables.SalesVar.dataSet" yaxisdatakey="sales" aggregation="sum" xaxisdatakey="entryDate" aggregationcolumn="sales" groupby="entryDate" xdateformat="%b" class="panel-sales"></wm-chart></wm-container>
+<wm-container direction="column" alignment="top-center" gap="0" name="containerPolicies" class="container-bg-white-elevated col-lg-4 col-md-4 col-xs-12" variant="bg-white-elevated" height="fill" wrap="false" padding="unset 12px" clipcontent="false">
+<wm-table statehandler="URL" name="executeGetTopSellingSalesTable1" title="TOP 5 SELLING POLICIES" dataset="bind:Variables.getTopSellingPolicies.dataSet" navigation="None" variant="default" height="100%" class="panel-table" enablesort="false" width="100%">
+<wm-table-column binding="name" caption="Policy" edit-widget-type="text" show="true" type="string" showineditmode="true" readonly="false"></wm-table-column>
+<wm-table-column binding="sales" caption="Earnings" widget-type="label" textalignment="right" edit-widget-type="number" show="true" type="long" showineditmode="true" readonly="false">
+<wm-label caption="bind:row.getProperty('sales')" class="h5-semibold" conditionalclass="" conditionalstyle=""></wm-label></wm-table-column></wm-table></wm-container></wm-container>
+<wm-container direction="row" alignment="top-left" gap="20" width="fill" name="containerbottomdashboard" class="app-container-default " variant="default" wrap="false">
+<wm-container direction="row" alignment="top-left" gap="20" name="containerGoalmainouter" class="app-container-default col-lg-8 col-md-8 col-xs-12" variant="default" clipcontent="false" wrap="false">
+<wm-container direction="row" alignment="top-left" class="container-bg-white-elevated col-lg-4 col-md-4 col-xs-12" variant="bg-white-elevated" height="fill" name="container20" clipcontent="false">
+<wm-panel iconclass="" autoclose="outsideClick" title="GOALS" class="panel-table" variant="table" name="panel3">
+<wm-panel-footer name="panel_footer2_1">
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" class="app-container-default" variant="default" name="container21">
+<wm-container direction="row" alignment="middle-left" gap="4" width="fill" class="app-container-default" variant="default" height="fill" name="container22">
+<wm-icon class="i icon-bg-xs-success2" variant="bg-xs-success2" iconclass="wi wi-lens" name="icon4"></wm-icon>
+<wm-container direction="column" alignment="middle-left" gap="4" width="fill" class="app-container-default" variant="default" wrap="false" height="fill" name="container23">
+<wm-label padding="unset" class="p label-p bold" type="p" variant="default:p" caption="Sales Target" name="label8_1"></wm-label>
+<wm-label padding="unset" class="label-p label-text-small-muted" type="p" variant="text-small-muted" caption="bind:((Variables.loggedInUser.dataSet.roles[0]=='manager') ? (Variables.QVGetSalesSum.dataSet.repCount?(Variables.weeklySalesTarget.dataSet.dataValue*4*Variables.QVGetSalesSum.dataSet.repCount):0) : Variables.weeklySalesTarget.dataSet.dataValue*4 ) | toCurrency: '$'" name="label9"></wm-label></wm-container></wm-container>
+<wm-container direction="row" alignment="middle-left" gap="4" width="fill" class="app-container-default" variant="default" height="fill" name="container24">
+<wm-icon class="icon-bg-xs-primary" variant="bg-xs-primary" iconclass="wi wi-lens" name="icon5"></wm-icon>
+<wm-container direction="column" alignment="middle-left" gap="4" width="fill" class="app-container-default" variant="default" wrap="false" name="container25">
+<wm-label padding="unset" class="p label-p bold" type="p" variant="default:p" caption="Target Achieved" name="label10"></wm-label>
+<wm-label padding="unset" class="label-p label-text-small-muted" type="p" variant="text-small-muted" caption="bind:Variables.QVGetSalesSum.dataSet.salesSum?Variables.QVGetSalesSum.dataSet.salesSum :'0' | toCurrency: '$'" name="label11"></wm-label></wm-container></wm-container></wm-container></wm-panel-footer>
+<wm-container direction="row" alignment="middle-center" gap="4" width="fill" class="app-container-default" variant="default" name="container26">
+<wm-progress-circle width="200px" height="200px" class="app-progress circle progress-circle-default" variant="filled:default" subtitle="Achieved" datavalue="bind:(Variables.QVGetSalesSum.dataSet.salesSum*100)/(Variables.weeklySalesTarget.dataSet.dataValue*4*Variables.QVGetSalesSum.dataSet.repCount)" name="progress_circle2" minvalue="0"></wm-progress-circle></wm-container></wm-panel></wm-container>
+<wm-container direction="column" alignment="top-left" gap="20" class="container-containerSalePipeline col-lg-4 col-md-4 col-xs-12" variant="containerSalePipeline" name="containerDealsandRenewals" wrap="false" height="fill" clipcontent="false">
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" name="containerDealStatus" class="container-bg-white-elevated overflow-x-auto" variant="bg-white-elevated" padding="unset 12px" show="bind: Widgets.MyViewTeamViewSwitch &amp;&amp; Widgets.MyViewTeamViewSwitch.datavalue === &quot;My View&quot;" height="350px" accessroles="Regional Sales Head,manager">
+<wm-table statehandler="URL" name="executeGetDealStatusTable1" title="YOUR DEALS" dataset="bind:Variables.QVGetDealStatus.dataSet" navigation="None" enablesort="false" variant="default" subheading="bind:&quot;$&quot;+(Variables.QVGetDealStatus.dataSet.reduce(reducer,0)/1000)+&quot;K&quot;" class="panel-table overflow-x-auto">
+<wm-table-column binding="quoteStatus" caption="Status" edit-widget-type="text" show="true" type="string" showineditmode="true" readonly="false"></wm-table-column>
+<wm-table-column binding="size" caption="Size" textalignment="center" edit-widget-type="number" show="true" type="long" showineditmode="true" readonly="false"></wm-table-column>
+<wm-table-column binding="volume" caption="Volume" textalignment="right" edit-widget-type="number" show="true" type="long" showineditmode="true" readonly="false"></wm-table-column></wm-table></wm-container>
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" class="container-bg-white-elevated overflow-x-auto" variant="bg-white-elevated" padding="unset 12px" show="bind:!( Widgets.MyViewTeamViewSwitch &amp;&amp; Widgets.MyViewTeamViewSwitch.datavalue === &quot;My View&quot;)" height="350px" name="panelTopPerformers" accessroles="Regional Sales Head,manager">
+<wm-table statehandler="URL" name="executeGetTopPerformersTable1" title="TOP PERFORMERS" dataset="bind:Variables.QVGetTopPerformers.dataSet" navigation="None" class="panel-table overflow-x-auto" variant="default">
+<wm-table-column binding="name" caption="Name" pcdisplay="true" mobiledisplay="true" tabletdisplay="true" type="string"></wm-table-column>
+<wm-table-column binding="percent" caption="Percent" pcdisplay="true" mobiledisplay="true" tabletdisplay="true" type="double"></wm-table-column></wm-table></wm-container>
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" name="containerTopPerformers" class="container-bg-white-elevated overflow-x-auto" variant="bg-white-elevated" padding="unset 12px" height="350px" show="bind:!( Widgets.MyViewTeamViewSwitch &amp;&amp; Widgets.MyViewTeamViewSwitch.datavalue === &quot;My View&quot;)" accessroles="Sales Executive,user">
+<wm-table gridfirstrowselect="true" editmode="dialog" statehandler="URL" name="panelTopTable" title="YOUR UPCOMING RENEWALS" dataset="bind:Variables.GetUpcomingSales.dataSet" navigation="None" variant="default" height="100%" show="true" showheader="false" class="panel-table overflow-x-auto">
+<wm-table-column binding="products.name" caption="Customers Name" widget-type="label" edit-widget-type="text" related-entity-name="Products" show="true" type="string" generator="assigned" readonly="true" showineditmode="true">
+<wm-label caption="bind:row.getProperty('quotes.customers.name').charAt(0)" class="label-circle-red me-2 p-1 rounded-circle text-center w-25" conditionalclass="" condtionalstyle=""></wm-label>
+<wm-label caption="bind:row.getProperty('quotes.customers.name')" class="fs-label-medium" conditionalclass="" condtionalstyle=""></wm-label></wm-table-column>
+<wm-table-column binding="renewalPeriod" caption="Renewal Period" widget-type="icon" edit-widget-type="number" show="true" type="integer" generator="assigned" showineditmode="true" readonly="false">
+<wm-icon caption="bind:row.getProperty('renewalPeriod')+' Days Left'" iconclass="sv-reset-clock" iconposition="left" class="fa-xs" conditionalclass="" conditionalstyle=""></wm-icon></wm-table-column></wm-table></wm-container></wm-container></wm-container>
+<wm-container direction="row" alignment="top-left" gap="4" class="container-bg-white-elevated col-lg-4 col-md-4 col-xs-12" variant="bg-white-elevated" name="container12" clipcontent="false">
+<wm-panel iconclass="" autoclose="outsideClick" title="YOUR LEADS OVERVIEW" name="leadsPanel" class="panel-footer-p-0 panel-footer-p-0-table overflow-x-auto" variant="footer-p-0-table" height="300px">
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" name="container11" class="app-container-default mb-3" variant="default" wrap="false">
+<wm-label padding="unset" class="label-h4-semibold-info" type="p" name="topLeadsLable" variant="h4-semibold-info" caption="20 Top Leads"></wm-label>
+<wm-container direction="row" alignment="middle-left" gap="4" width="fill" name="container12_1" class="app-container-default" variant="default">
+<wm-icon name="icon1" class="icon-sm-primary" variant="sm-primary" iconclass="sv-graph-up"></wm-icon>
+<wm-label padding="unset" class="h6 text-muted" type="p" name="label5" variant="default:h6" caption="50% (Compared to previous Month)"></wm-label></wm-container></wm-container>
+<wm-table statehandler="URL" name="executeGetDealStatusTable1_1" title="" dataset="bind:Variables.QVGetDealStatus.dataSet" navigation="None" enablesort="false" variant="default">
+<wm-table-column binding="quoteStatus" caption="Policy" widget-type="label" edit-widget-type="text" show="true" type="string" showineditmode="true" readonly="false">
+<wm-label caption="bind:row.getProperty('quoteStatus')" class="fs-label-medium" conditionalclass="" conditionalstyle=""></wm-label></wm-table-column>
+<wm-table-column binding="volume" caption="Earnings" widget-type="label" textalignment="right" edit-widget-type="number" show="true" type="long" showineditmode="true" readonly="false">
+<wm-label caption="bind:row.getProperty('volume')" class="h6-medium text-muted" conditionalclass="" conditionalstyle=""></wm-label></wm-table-column></wm-table>
+<wm-panel-footer name="panel_footer2"></wm-panel-footer></wm-panel></wm-container></wm-container></wm-container></wm-page-content></wm-content></wm-page>

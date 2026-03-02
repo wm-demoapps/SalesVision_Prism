@@ -1,0 +1,23 @@
+{
+  "header" : {
+    "mapping" : {
+      "background" : {
+        "value" : "{color.surface.container.@.value}"
+      },
+      "shadow" : {
+        "value" : "{elevation.shadow.1.value}"
+      },
+      "border" : {
+        "width" : {
+          "value" : "0px 0px 0px 0px"
+        }
+      },
+      "padding" : {
+        "value" : "var(--wm-space-5) var(--wm-space-8)"
+      },
+      "color" : {
+        "value" : "{color.on-surface.@.value}"
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "modal" : {
+    "appearances" : {
+      "default" : {
+        "variantGroups" : {
+          "size" : {
+            "sm" : {
+              "width" : {
+                "value" : "660px"
+              },
+              "radius" : {
+                "value" : "{radius.sm.value}"
+              },
+              "backdrop" : {
+                "background" : {
+                  "value" : "{color.surface.container.highest.@.value}"
+                },
+                "opacity" : {
+                  "value" : "100%"
+                }
+              },
+              "background" : {
+                "value" : "{color.surface.container.@.value}"
+              },
+              "body" : {
+                "padding" : {
+                  "value" : "{space.4.value} {space.12.value}"
+                }
+              },
+              "title" : {
+                "font-family" : {
+                  "value" : "{h1.font-family.value}"
+                },
+                "font-size" : {
+                  "value" : "{h3.font-size.value}"
+                },
+                "font-weight" : {
+                  "value" : "{h3.font-weight.value}"
+                },
+                "letter-spacing" : {
+                  "value" : "{h3.letter-spacing.value}"
+                },
+                "line-height" : {
+                  "value" : "{h3.line-height.value}"
+                }
+              },
+              "header" : {
+                "padding" : {
+                  "value" : "{space.6.value} {space.8.value}"
+                }
+              }
+            },
+            "xs" : {
+              "backdrop" : {
+                "background" : {
+                  "value" : "{color.surface.container.highest.@.value}"
+                },
+                "opacity" : {
+                  "value" : "100%"
+                }
+              },
+              "radius" : {
+                "value" : "{radius.sm.value}"
+              },
+              "title" : {
+                "font-family" : {
+                  "value" : "{h1.font-family.value}"
+                },
+                "font-size" : {
+                  "value" : "{h3.font-size.value}"
+                },
+                "font-weight" : {
+                  "value" : "{h3.font-weight.value}"
+                },
+                "letter-spacing" : {
+                  "value" : "{h3.letter-spacing.value}"
+                },
+                "line-height" : {
+                  "value" : "{h3.line-height.value}"
+                }
+              },
+              "width" : {
+                "value" : "400px"
+              },
+              "body" : {
+                "padding" : {
+                  "value" : "{space.8.value} {space.6.value}"
+                }
+              },
+              "footer" : {
+                "padding" : {
+                  "value" : "{space.4.value}"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

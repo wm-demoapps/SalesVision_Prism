@@ -1,0 +1,268 @@
+/* font families */
+@font-face {
+    font-family: 'Inter';
+    src: url('resources/fonts/Inter-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter-medium';
+    src: url('resources/fonts/Inter-Medium.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter-semibold';
+    src: url('resources/fonts/Inter-SemiBold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter-bold';
+    src: url('resources/fonts/Inter-Bold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* product fix */
+/* leftnav */
+.wm-app .app-nav-full.app-left-panel.app-nav-drawer .app-nav-item:has(:hover),
+.wm-app .app-nav-full.app-left-panel.app-nav-drawer .app-nav-item:has(:focus),
+.wm-app .app-nav-full.app-left-panel.app-nav-drawer .app-nav-item.active,
+.wm-app .app-nav-full.app-left-panel.app-nav-drawer .app-nav-item .app-anchor.active {
+    --wm-aside-left-nav-item-color: var(--wm-color-white) !important;
+    --wm-aside-left-nav-item-background: var(--wm-color-primary) !important;
+    --wm-aside-left-nav-item-border-radius: var(--wm-radius-xs) !important;
+}
+
+/*left height issue fix for now added here until fix come from platform*/
+@media (min-width: 992px) {
+    .wm-app:has(.app-left-panel.app-nav-full):not(:has(.app-right-panel.app-nav-full)) .app-content {
+        margin-left: var(--wm-aside-left-nav-width);
+    }
+}
+
+.wm-app .app-left-panel.app-nav-drawer,
+.wm-app .app-left-panel.app-nav-rail {
+    position: fixed;
+    height: 100%;
+}
+
+/* pagination */
+.wm-app .app-datanavigator .pagination .disabled a {
+    --wm-anchor-color: var(--wm-color-on-surface-variant);
+    --wm-anchor-font-size: var(--wm-label-medium-font-size);
+    --wm-anchor-font-family: var(--wm-label-medium-font-family);
+}
+
+/* list salespipeline*/
+.wm-app .app-livelist.list-tasks .app-list-item {
+    border-bottom: var(--wm-border-width-base) var(--wm-border-style-base) var(--wm-color-border-color1);
+}
+
+/* replist my team*/
+.wm-app .app-livelist.list-repList .list-group {
+    gap: var(--wm-space-2);
+}
+
+.wm-app .app-livelist.list-repList .app-list-item {
+    border: var(--wm-border-width-base) var(--wm-border-style-base) var(--wm-color-border-color3);
+    border-radius: var(--wm-radius-xs) !important;
+    box-shadow: var(--wm-elevation-shadow-2);
+}
+
+.wm-app .app-livelist.list-repList .app-list-item.active {
+    border: var(--wm-border-width-base) var(--wm-border-style-base) var(--wm-color-primary);
+}
+
+/* switch - Need provision to change text styles */
+.wm-app .app-switch.switch-dashboard>.btn-group>.btn {
+    font-size: var(--wm-body-medium-font-size);
+    font-family: var(--wm-body-medium-font-family);
+    font-weight: var(--wm-body-medium-font-weight);
+    line-height: normal;
+}
+
+.wm-app .app-switch.switch-dashboard>.btn-group {
+    padding: var(--wm-space-1);
+    border: var(--wm-border-width-base) var(--wm-border-style-base) var(--wm-color-border-color2);
+    border-radius: var(--wm-radius-xs);
+}
+
+.wm-app .app-switch>.btn-group>.btn:first-child {
+    border-top-right-radius: var(--wm-switch-btn-radius);
+    border-bottom-right-radius: var(--wm-switch-btn-radius);
+}
+
+.wm-app .app-switch>.btn-group>.btn:last-child {
+    border-top-left-radius: var(--wm-switch-btn-radius);
+    border-bottom-left-radius: var(--wm-switch-btn-radius);
+}
+
+/* project specific custoization */
+/* leftnav */
+.wm-app .app-left-panel {
+    z-index: 4;
+    padding: var(--wm-aside-left-nav-padding) !important;
+}
+
+/* to table */
+.wm-app .app-grid .table>thead tr th:last-child {
+    border-radius: 0 var(--wm-radius-xs) var(--wm-radius-xs) 0;
+}
+
+.wm-app .app-grid .table>thead tr th:first-child {
+    border-radius: var(--wm-radius-xs) 0 0 var(--wm-radius-xs);
+}
+
+/* table default search */
+.wm-app .app-grid>.app-datagrid>.form-search .form-control.app-textbox {
+    border-top-right-radius: var(--wm-radius-xs);
+    border-bottom-right-radius: var(--wm-radius-xs);
+    min-width: 200px;
+}
+
+.wm-app .app-grid>.app-datagrid>.form-search .form-control.app-select {
+    border-top-left-radius: var(--wm-radius-xs);
+    border-bottom-left-radius: var(--wm-radius-xs);
+    margin-left: var(--wm-space-3);
+}
+
+/* select */
+.wm-app .form-select {
+    width: 100%;
+}
+
+/* progress-circle */
+.wm-app .app-progress.circle.progress circle-progress>svg circle:last-of-type {
+    stroke-width: 24px;
+    opacity: 70%;
+}
+
+.wm-app .app-progress.circle svg path {
+    stroke-width: 32px;
+    stroke-linecap: square;
+}
+
+/* my profile badges list*/
+.wm-app .app-livelist.list-badges .list-group {
+    justify-content: space-between;
+    gap: var(--wm-space-3);
+}
+
+.wm-app .app-livelist.list-badges .list-group .app-list-item {
+    flex: 1;
+}
+
+/* dialog */
+.wm-app .modal-dialog .modal-content .modal-header .app-dialog-close {
+    right: 16px;
+    top: 14px;
+}
+
+.wm-app .modal-dialog.modal-sm {
+    font-size: var(--wm-h3-font-size);
+    font-family: var(--wm-h1-font-family);
+}
+
+.wm-app .modal-dialog.modal-sm .modal-content .modal-header {
+    border-bottom: var(--wm-border-width-base) var(--wm-border-style-base) var(--wm-color-border-color4);
+
+}
+
+/* scrollbar */
+.wm-app *::-webkit-scrollbar {
+    width: 0;
+}
+
+/* calendar styles */
+.wm-app .app-calendar.calendar-type2 .fc-toolbar-title {
+    font-size: var(--wm-h4-font-size);
+    position: absolute;
+    text-align: center;
+    width: 100%;
+    top: -30px;
+}
+
+.wm-app .app-calendar.calendar-type2 table {
+    background-color: var(--wm-color-surface-bright);
+    border-radius: var(--wm-radius-xs);
+    padding: var(--wm-space-3);
+}
+
+.wm-app .app-calendar.calendar-type2 .fc .fc-col-header {
+    box-shadow: none;
+}
+
+.wm-app .app-calendar.calendar-type2 .fc .fc-col-header-cell-cushion {
+    padding: var(--wm-space-3) var(--wm-space-0);
+}
+
+.wm-app .app-calendar.calendar-type2 .fc .fc-daygrid-body-unbalanced .fc-daygrid-day-events {
+    min-height: auto;
+    display: none;
+}
+
+.wm-app .app-calendar.calendar-type2 .fc .fc-daygrid-day-number {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--wm-space-3) var(--wm-space-2);
+}
+
+.wm-app .app-calendar.calendar-type2 .fc .fc-daygrid-day.fc-day-today {
+    /* background-color: var(--wm-color-primary); */
+    border-radius: var(--wm-radius-sm);
+}
+
+.wm-app .app-calendar.calendar-type2 .fc-header-toolbar.fc-toolbar {
+    display: inline-block;
+}
+
+.wm-app .app-calendar.calendar-type2 .fc .fc-toolbar .fc-next-button {
+    float: right;
+}
+
+.wm-app .app-calendar.calendar-type2 .fc .fc-toolbar .fc-button {
+    border: var(--wm-border-width-base) var(--wm-border-style-base) var(--wm-color-border-color5);
+    background-color: var(--wm-color-surface-container);
+    color: var(--wm-color-surface-tint);
+    border-radius: var(--wm-radius-xs);
+    height: 32px;
+    min-height: 32px;
+    width: 32px;
+    align-items: center;
+    justify-content: center;
+    display: inline-flex;
+}
+
+.wm-app .app-calendar.calendar-type2 .fc .fc-toolbar .fc-button-primary:focus {
+    box-shadow: none;
+}
+
+/* Prefab styles */
+.wm-app .noUi-value {
+    position: absolute;
+}
+
+.wm-app .noUi-marker {
+    position: absolute;
+}
+
+.wm-app .noUi-connect,
+.wm-app .noUi-origin {
+    position: absolute;
+}
+
+.wm-app .noUi-pips {
+    position: absolute;
+}
+
+.wm-app .noUi-connect {
+    background: var(--wm-color-primary);
+}

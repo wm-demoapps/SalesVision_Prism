@@ -1,0 +1,168 @@
+{
+  "switch" : {
+    "mapping" : {
+      "btn" : {
+        "background" : {
+          "@" : {
+            "value" : "{color.surface.variant.@.value}"
+          }
+        }
+      },
+      "states" : {
+        "selected" : {
+          "btn" : {
+            "background" : {
+              "@" : {
+                "value" : "{color.primary.@.value}"
+              }
+            },
+            "color" : {
+              "@" : {
+                "value" : "{color.on-primary.@.value}"
+              }
+            }
+          }
+        }
+      }
+    },
+    "appearances" : {
+      "secondary" : {
+        "mapping" : {
+          "btn" : {
+            "height" : {
+              "@" : {
+                "value" : "auto"
+              }
+            },
+            "padding" : {
+              "value" : "{space.1.value}"
+            },
+            "border" : {
+              "width" : {
+                "value" : "{border.width.base.value}"
+              },
+              "style" : {
+                "value" : "{border.style.none.value}"
+              },
+              "color" : {
+                "@" : {
+                  "value" : "{color.border.color2.value}"
+                }
+              }
+            },
+            "radius" : {
+              "value" : "{radius.xs.value}"
+            },
+            "icon" : {
+              "size" : {
+                "value" : "{icon.size.sm.value}"
+              }
+            },
+            "background" : {
+              "@" : {
+                "value" : "{color.transparent.value}"
+              }
+            },
+            "color" : {
+              "@" : {
+                "value" : "{color.on-surface.@.value}"
+              }
+            },
+            "text-decoration" : {
+              "value" : "none"
+            },
+            "state" : {
+              "layer" : {
+                "color" : {
+                  "@" : {
+                    "value" : "{color.on-surface.@.value}"
+                  }
+                },
+                "opacity" : {
+                  "value" : "0"
+                }
+              }
+            }
+          },
+          "states" : {
+            "hover" : {
+              "btn" : {
+                "state" : {
+                  "layer" : {
+                    "opacity" : {
+                      "value" : "{opacity.hover.value}"
+                    }
+                  }
+                }
+              }
+            },
+            "focus" : {
+              "btn" : {
+                "state" : {
+                  "layer" : {
+                    "opacity" : {
+                      "value" : "{opacity.focus.value}"
+                    }
+                  }
+                },
+                "color" : {
+                  "@" : {
+                    "value" : "{color.primary.@.value}"
+                  }
+                }
+              }
+            },
+            "active" : {
+              "btn" : {
+                "state" : {
+                  "layer" : {
+                    "opacity" : {
+                      "value" : "{opacity.active.value}"
+                    }
+                  }
+                }
+              }
+            },
+            "selected" : {
+              "btn" : {
+                "background" : {
+                  "@" : {
+                    "value" : "{color.primary.@.value}"
+                  }
+                },
+                "color" : {
+                  "@" : {
+                    "value" : "{color.on-primary.@.value}"
+                  }
+                },
+                "border" : {
+                  "color" : {
+                    "@" : {
+                      "value" : "{color.outline.@.value}"
+                    }
+                  }
+                },
+                "state" : {
+                  "layer" : {
+                    "color" : {
+                      "@" : {
+                        "value" : "{color.primary.@.value}"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "secondary" : {
+          "source" : "user"
+        }
+      }
+    }
+  }
+}

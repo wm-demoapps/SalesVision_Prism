@@ -1,0 +1,141 @@
+{
+  "h2" : {
+    "font-size" : {
+      "value" : "24px"
+    },
+    "line-height" : {
+      "value" : "28px"
+    },
+    "font-weight" : {
+      "value" : "400"
+    }
+  },
+  "h3" : {
+    "font-size" : {
+      "value" : "18px"
+    },
+    "line-height" : {
+      "value" : "20px"
+    },
+    "font-weight" : {
+      "value" : "400"
+    }
+  },
+  "h4" : {
+    "font-size" : {
+      "value" : "15px"
+    },
+    "line-height" : {
+      "value" : "20px"
+    }
+  },
+  "h5" : {
+    "font-size" : {
+      "value" : "13px"
+    },
+    "font-weight" : {
+      "value" : "400"
+    },
+    "line-height" : {
+      "value" : "18px"
+    }
+  },
+  "h1" : {
+    "font-weight" : {
+      "value" : "400"
+    },
+    "font-family" : {
+      "value" : "Inter-bold,Roboto, Arial, Helvetica, sans-serif"
+    }
+  },
+  "h6" : {
+    "font-size" : {
+      "value" : "12px"
+    },
+    "line-height" : {
+      "value" : "15px"
+    }
+  },
+  "p" : {
+    "font-size" : {
+      "value" : "13px"
+    },
+    "font-weight" : {
+      "value" : "400"
+    }
+  },
+  "label" : {
+    "large" : {
+      "font-size" : {
+        "value" : "16px"
+      },
+      "font-weight" : {
+        "value" : "600"
+      },
+      "line-height" : {
+        "value" : "24px"
+      },
+      "font-family" : {
+        "value" : "Inter-semibold,Roboto, Arial, Helvetica, sans-serif"
+      }
+    },
+    "small" : {
+      "font-weight" : {
+        "value" : "400"
+      },
+      "font-size" : {
+        "value" : "10px"
+      },
+      "letter-spacing" : {
+        "value" : "0.25px"
+      }
+    },
+    "medium" : {
+      "font-size" : {
+        "value" : "14px"
+      },
+      "font-family" : {
+        "value" : "Inter-medium,Roboto, Arial, Helvetica, sans-serif"
+      },
+      "font-weight" : {
+        "value" : "500"
+      },
+      "letter-spacing" : {
+        "value" : "0.25px"
+      }
+    }
+  },
+  "body" : {
+    "medium" : {
+      "font-size" : {
+        "value" : "13px"
+      }
+    },
+    "large" : {
+      "font-weight" : {
+        "value" : "400"
+      },
+      "letter-spacing" : {
+        "value" : "normal"
+      }
+    },
+    "small" : {
+      "font-size" : {
+        "value" : "11px"
+      }
+    }
+  },
+  "font" : {
+    "family" : {
+      "brand" : {
+        "value" : "Inter,Roboto, Arial, Helvetica, sans-serif"
+      },
+      "plain" : {
+        "value" : "Inter,Roboto, Arial, Helvetica, sans-serif"
+      },
+      "backup" : {
+        "value" : "Inter,Arial, Helvetica, sans-serif"
+      }
+    }
+  }
+}

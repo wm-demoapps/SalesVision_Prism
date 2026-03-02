@@ -1,0 +1,316 @@
+{
+  "label" : {
+    "appearances" : {
+      "h3-bold" : {
+        "mapping" : {
+          "color" : {
+            "value" : "inherit"
+          },
+          "margin" : {
+            "value" : "{space.0.value}"
+          },
+          "padding" : {
+            "value" : "{space.0.value}"
+          },
+          "font-size" : {
+            "value" : "{h3.font-size.value}"
+          },
+          "font-weight" : {
+            "value" : "{h1.font-weight.value}"
+          },
+          "line-height" : {
+            "value" : "{body.medium.line-height.value}"
+          },
+          "letter-spacing" : {
+            "value" : "{body.medium.letter-spacing.value}"
+          },
+          "font-family" : {
+            "value" : "{h1.font-family.value}"
+          },
+          "background-color" : {
+            "value" : "none"
+          }
+        }
+      },
+      "h4-semibold-info" : {
+        "mapping" : {
+          "color" : {
+            "value" : "{color.info.@.value}"
+          },
+          "margin" : {
+            "value" : "{space.0.value}"
+          },
+          "padding" : {
+            "value" : "{space.0.value}"
+          },
+          "font-size" : {
+            "value" : "{h4.font-size.value}"
+          },
+          "font-weight" : {
+            "value" : "{h4.font-weight.value}"
+          },
+          "line-height" : {
+            "value" : "{h4.line-height.value}"
+          },
+          "letter-spacing" : {
+            "value" : "{h4.letter-spacing.value}"
+          },
+          "font-family" : {
+            "value" : "{label.large.font-family.value}"
+          },
+          "background-color" : {
+            "value" : "none"
+          }
+        }
+      },
+      "circle-red" : {
+        "mapping" : {
+          "color" : {
+            "value" : "#d59b94ff"
+          },
+          "margin" : {
+            "value" : "{space.0.value}"
+          },
+          "padding" : {
+            "value" : "{space.0.value}"
+          },
+          "font-size" : {
+            "value" : "{body.medium.font-size.value}"
+          },
+          "font-weight" : {
+            "value" : "{body.medium.font-weight.value}"
+          },
+          "line-height" : {
+            "value" : "{body.medium.line-height.value}"
+          },
+          "letter-spacing" : {
+            "value" : "{body.medium.letter-spacing.value}"
+          },
+          "font-family" : {
+            "value" : "{body.medium.font-family.value}"
+          },
+          "background-color" : {
+            "value" : "#f7eae3ff"
+          }
+        }
+      },
+      "name-selected-label" : {
+        "mapping" : {
+          "color" : {
+            "value" : "inherit"
+          },
+          "margin" : {
+            "value" : "{space.0.value}"
+          },
+          "padding" : {
+            "value" : "{space.0.value}"
+          },
+          "font-size" : {
+            "value" : "{h2.font-size.value}"
+          },
+          "font-weight" : {
+            "value" : "{font.weight.500.value}"
+          },
+          "line-height" : {
+            "value" : "{h2.line-height.value}"
+          },
+          "letter-spacing" : {
+            "value" : "{h2.letter-spacing.value}"
+          },
+          "font-family" : {
+            "value" : "Inter"
+          },
+          "background-color" : {
+            "value" : "none"
+          }
+        }
+      },
+      "h6-medium" : {
+        "mapping" : {
+          "color" : {
+            "value" : "{color.inherit.value}"
+          },
+          "margin" : {
+            "value" : "{space.0.value}"
+          },
+          "padding" : {
+            "value" : "{space.0.value}"
+          },
+          "font-size" : {
+            "value" : "{h6.font-size.value}"
+          },
+          "font-weight" : {
+            "value" : "{h6.font-weight.value}"
+          },
+          "line-height" : {
+            "value" : "{h6.line-height.value}"
+          },
+          "letter-spacing" : {
+            "value" : "{h6.letter-spacing.value}"
+          },
+          "font-family" : {
+            "value" : "{label.medium.font-family.value}"
+          },
+          "background-color" : {
+            "value" : "none"
+          }
+        }
+      },
+      "h4-black" : {
+        "mapping" : {
+          "color" : {
+            "value" : "{color.black.@.value}"
+          },
+          "margin" : {
+            "value" : "{space.0.value}"
+          },
+          "padding" : {
+            "value" : "{space.0.value}"
+          },
+          "font-size" : {
+            "value" : "{h4.font-size.value}"
+          },
+          "font-weight" : {
+            "value" : "{body.medium.font-weight.value}"
+          },
+          "line-height" : {
+            "value" : "{body.medium.line-height.value}"
+          },
+          "letter-spacing" : {
+            "value" : "{body.medium.letter-spacing.value}"
+          },
+          "font-family" : {
+            "value" : "{body.medium.font-family.value}"
+          },
+          "background-color" : {
+            "value" : "none"
+          }
+        }
+      },
+      "h5-semibold" : {
+        "mapping" : {
+          "color" : {
+            "value" : "{color.on-background.@.value}"
+          },
+          "margin" : {
+            "value" : "{space.0.value}"
+          },
+          "padding" : {
+            "value" : "{space.0.value}"
+          },
+          "font-size" : {
+            "value" : "{h5.font-size.value}"
+          },
+          "font-weight" : {
+            "value" : "{h5.font-weight.value}"
+          },
+          "line-height" : {
+            "value" : "{h5.line-height.value}"
+          },
+          "letter-spacing" : {
+            "value" : "{h5.letter-spacing.value}"
+          },
+          "font-family" : {
+            "value" : "{label.large.font-family.value}"
+          },
+          "background-color" : {
+            "value" : ""
+          }
+        }
+      },
+      "text-small-muted" : {
+        "mapping" : {
+          "color" : {
+            "value" : "{color.on-surface.variant.@.value}"
+          },
+          "margin" : {
+            "value" : "{space.0.value}"
+          },
+          "padding" : {
+            "value" : "{space.0.value}"
+          },
+          "font-size" : {
+            "value" : "{label.small.font-size.value}"
+          },
+          "font-weight" : {
+            "value" : "{label.small.font-weight.value}"
+          },
+          "line-height" : {
+            "value" : "{label.small.line-height.value}"
+          },
+          "letter-spacing" : {
+            "value" : "{label.small.letter-spacing.value}"
+          },
+          "font-family" : {
+            "value" : "{label.small.font-family.value}"
+          },
+          "background-color" : {
+            "value" : "none"
+          }
+        }
+      },
+      "h2-medium" : {
+        "mapping" : {
+          "color" : {
+            "value" : "inherit"
+          },
+          "margin" : {
+            "value" : "{space.0.value}"
+          },
+          "padding" : {
+            "value" : "{space.0.value}"
+          },
+          "font-size" : {
+            "value" : "{h2.font-size.value}"
+          },
+          "font-weight" : {
+            "value" : "{h2.font-weight.value}"
+          },
+          "line-height" : {
+            "value" : "{h2.line-height.value}"
+          },
+          "letter-spacing" : {
+            "value" : "{h2.letter-spacing.value}"
+          },
+          "font-family" : {
+            "value" : "{label.medium.font-family.value}"
+          },
+          "background-color" : {
+            "value" : "none"
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "h3-bold" : {
+          "source" : "user"
+        },
+        "h4-semibold-info" : {
+          "source" : "user"
+        },
+        "circle-red" : {
+          "source" : "user"
+        },
+        "name-selected-label" : {
+          "source" : "user"
+        },
+        "h6-medium" : {
+          "source" : "user"
+        },
+        "h4-black" : {
+          "source" : "user"
+        },
+        "h5-semibold" : {
+          "source" : "user"
+        },
+        "text-small-muted" : {
+          "source" : "user"
+        },
+        "h2-medium" : {
+          "source" : "user"
+        }
+      }
+    }
+  }
+}

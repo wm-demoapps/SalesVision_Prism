@@ -1,0 +1,7 @@
+{
+  "id" : "SalesVision",
+  "type" : "DataService",
+  "packageNames" : [ "com.wavemaker.salesvision_prism.salesvision" ],
+  "title" : "SalesVision",
+  "mockEnabled" : false
+}

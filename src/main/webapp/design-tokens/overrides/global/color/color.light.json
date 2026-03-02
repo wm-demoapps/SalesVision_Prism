@@ -1,0 +1,281 @@
+{
+  "color" : {
+    "info" : {
+      "@" : {
+        "value" : "#395DE1"
+      },
+      "container" : {
+        "@" : {
+          "value" : "#b0b9ff"
+        }
+      }
+    },
+    "on-info" : {
+      "@" : {
+        "value" : "#ffffff"
+      },
+      "container" : {
+        "@" : {
+          "value" : "#003ebb"
+        }
+      }
+    },
+    "warning" : {
+      "@" : {
+        "value" : "#d7c61a"
+      },
+      "container" : {
+        "@" : {
+          "value" : "#ffff8b"
+        }
+      }
+    },
+    "on-warning" : {
+      "@" : {
+        "value" : "#000000"
+      },
+      "container" : {
+        "@" : {
+          "value" : "#afa200"
+        }
+      }
+    },
+    "error" : {
+      "@" : {
+        "value" : "#E04748"
+      },
+      "container" : {
+        "@" : {
+          "value" : "#ffada2"
+        }
+      }
+    },
+    "on-error" : {
+      "@" : {
+        "value" : "#000000"
+      },
+      "container" : {
+        "@" : {
+          "value" : "#9a0017"
+        }
+      }
+    },
+    "primary" : {
+      "@" : {
+        "value" : "#004852"
+      },
+      "container" : {
+        "@" : {
+          "value" : "#6aa2ae"
+        }
+      },
+      "fixed" : {
+        "@" : {
+          "value" : "#76afba"
+        },
+        "dim" : {
+          "value" : "#76afba"
+        }
+      }
+    },
+    "on-primary" : {
+      "@" : {
+        "value" : "#ffffff"
+      },
+      "container" : {
+        "@" : {
+          "value" : "#00202a"
+        }
+      },
+      "fixed" : {
+        "@" : {
+          "value" : "#000000"
+        },
+        "variant" : {
+          "value" : "#000e17"
+        }
+      }
+    },
+    "inverse" : {
+      "primary" : {
+        "@" : {
+          "value" : "#a7e0ec"
+        }
+      },
+      "surface" : {
+        "@" : {
+          "value" : "#ffffff"
+        }
+      },
+      "on-surface" : {
+        "@" : {
+          "value" : "#05080E"
+        }
+      }
+    },
+    "success" : {
+      "@" : {
+        "value" : "#CAF263"
+      },
+      "container" : {
+        "@" : {
+          "value" : "#E4F8B0"
+        }
+      }
+    },
+    "on-success" : {
+      "@" : {
+        "value" : "#000000"
+      },
+      "container" : {
+        "@" : {
+          "value" : "#7da70e"
+        }
+      }
+    },
+    "background" : {
+      "@" : {
+        "value" : "#F6F6F5"
+      }
+    },
+    "on-background" : {
+      "@" : {
+        "value" : "#05080E"
+      }
+    },
+    "outline" : {
+      "@" : {
+        "value" : "#B9B9C3"
+      },
+      "variant" : {
+        "value" : "#ffffff"
+      }
+    },
+    "shadow" : {
+      "@" : {
+        "value" : "#d7d7d6"
+      }
+    },
+    "scrim" : {
+      "@" : {
+        "value" : "#F6F6F5"
+      }
+    },
+    "surface" : {
+      "@" : {
+        "value" : "#F6F6F5"
+      },
+      "variant" : {
+        "@" : {
+          "value" : "#FFFFFF"
+        }
+      },
+      "bright" : {
+        "@" : {
+          "value" : "#EEEFE7"
+        }
+      },
+      "dim" : {
+        "@" : {
+          "value" : "#5E5873"
+        }
+      },
+      "tint" : {
+        "@" : {
+          "value" : "#92929D"
+        }
+      },
+      "container" : {
+        "@" : {
+          "value" : "#FFFFFF"
+        },
+        "low" : {
+          "@" : {
+            "value" : "#0000001A"
+          }
+        },
+        "lowest" : {
+          "@" : {
+            "value" : "#ffffff"
+          }
+        },
+        "high" : {
+          "@" : {
+            "value" : "#ffffff"
+          }
+        },
+        "highest" : {
+          "@" : {
+            "value" : "rgba(0, 0, 0, 0.4)"
+          }
+        }
+      }
+    },
+    "on-surface" : {
+      "@" : {
+        "value" : "#05080E"
+      },
+      "variant" : {
+        "@" : {
+          "value" : "#718096"
+        }
+      }
+    },
+    "border" : {
+      "@" : {
+        "value" : "#CECED7"
+      },
+      "color1" : {
+        "value" : "#EDF2F7"
+      },
+      "color2" : {
+        "value" : "#D3D3D3"
+      },
+      "color3" : {
+        "value" : "#D8D8D85E"
+      },
+      "color4" : {
+        "value" : "rgba(0, 0, 0, 0.1)"
+      },
+      "color5" : {
+        "value" : "#E2E2EA"
+      }
+    },
+    "secondary" : {
+      "@" : {
+        "value" : "#9dd213ff"
+      },
+      "container" : {
+        "@" : {
+          "value" : "#ffff89"
+        }
+      },
+      "fixed" : {
+        "@" : {
+          "value" : "rgba(255, 220, 40, 0.15)"
+        },
+        "dim" : {
+          "value" : "#FAFAFA"
+        }
+      }
+    },
+    "on-secondary" : {
+      "@" : {
+        "value" : "#000000"
+      },
+      "container" : {
+        "@" : {
+          "value" : "#69a100"
+        }
+      },
+      "fixed" : {
+        "@" : {
+          "value" : "#1f5b00"
+        },
+        "variant" : {
+          "value" : "#4f8900"
+        }
+      }
+    }
+  }
+}

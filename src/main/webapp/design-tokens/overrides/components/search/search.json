@@ -1,0 +1,13 @@
+{
+  "search" : {
+    "mapping" : {
+      "dropdown" : {
+        "menu" : {
+          "background" : {
+            "value" : "{color.white.@.value}"
+          }
+        }
+      }
+    }
+  }
+}
